@@ -164,31 +164,26 @@ def badge_rel(slug, entry):
     return f"badges/{slug}/{img}"
 
 
-def verify_link(entry, course):
-    url = safe_url(entry.get("url"))
-    if not url:
-        return ""
-    return f'<a href="{esc(url)}" aria-label="Verify {course}">Verify</a>'
-
-
 def credential_row(slug, entry, issuer):
     course = esc(entry["course"])
+    url = safe_url(entry.get("url"))
+    link = (lambda inner: f'<a href="{esc(url)}">{inner}</a>') if url else (lambda inner: inner)
     rel = badge_rel(slug, entry)
     badge = ""
     if rel:
-        badge = (f'<img src="{esc(quote(rel))}" width="{BADGE_WIDTH}" height="{BADGE_WIDTH}" '
-               f'alt="{course}, {esc(issuer)} badge">')
+        badge = link(f'<img src="{esc(quote(rel))}" width="{BADGE_WIDTH}" height="{BADGE_WIDTH}" '
+                     f'alt="{course}, {esc(issuer)} badge">')
     issued = esc(fmt_day(entry.get("issued"))).replace(" ", "&nbsp;")
-    title = f"<b>{course}</b>"
+    title = f"<b>{link(course)}</b>"
     if issued:
         title += f"<br>Issued&nbsp;{issued}"
-    cells = [badge, title, verify_link(entry, course)]
+    cells = [badge, title]
     return "<tr>\n" + "\n".join(f'<td valign="middle">{c}</td>' for c in cells) + "\n</tr>"
 
 
 def issuer_table(slug, entries, issuer):
-    heads = ["Badge", "Credential", "Verify"]
-    widths = ["", ' width="100%"', ""]
+    heads = ["Badge", "Credential"]
+    widths = ["", ' width="100%"']
     head = "<tr>\n" + "\n".join(
         f'<th align="left"{w}>{h}</th>' for h, w in zip(heads, widths)) + "\n</tr>"
     rows = [credential_row(slug, e, issuer) for e in entries]
@@ -239,15 +234,14 @@ def render_readme(found):
         '<p align="center">',
         f'  <img alt="{plural(total, "credential")}" src="{shield("credentials", str(total))}">',
         f'  <img alt="{plural(len(order), "issuer")}" src="{shield("issuers", str(len(order)))}">',
-        f'  <img alt="Last updated {updated}" src="{shield("last updated", updated)}">',
+        f'  <img alt="Latest credential {updated}" src="{shield("latest credential", updated)}">',
         '</p>',
         '',
     ]
     nav = " · ".join(
         f'<a href="#{slugify(issuer_name(s))}">{esc(issuer_name(s))}</a> ({len(found[s])})'
         for s in order)
-    out += ['<p align="center">AI and data credentials, each one verified by its issuer.</p>', '',
-            f'<p align="center">{nav}</p>', '', '---', '']
+    out += [f'<p align="center">{nav}</p>', '']
 
     for slug in order:
         name = issuer_name(slug)
@@ -261,7 +255,7 @@ def render_readme(found):
 
     out += [
         '---', '',
-        '<p align="center"><sub>Every badge links to the issuer\'s own verification page, '
+        '<p align="center"><sub>Every badge and course title links to the issuer\'s own verification page, '
         'so each credential can be checked at the source.</sub></p>',
     ]
     return "\n".join(out).rstrip() + "\n"
@@ -285,35 +279,33 @@ def _rosette(cx, cy, scale, R, r, d, turns, rot):
 
 def header_svg(mode):
     p = PALETTES[mode]
-    w, h = 1280, 300
-    cx, cy = 1130, 150
+    w, h = 1280, 140
+    cx, cy = 1130, 70
     rosettes = []
     for i, (R, r, d, turns, op) in enumerate(
             [(100, 37, 62, 37, .95), (100, 29, 48, 29, .55), (100, 13, 22, 13, .4)]):
-        path = _rosette(cx, cy, 1.0 - i * .17, R, r, d, turns, i * .21)
+        path = _rosette(cx, cy, 0.62 - i * .1, R, r, d, turns, i * .21)
         rosettes.append(f'<path d="{path}" fill="none" stroke="{p["seal"]}" '
                         f'stroke-width=".7" opacity="{op}"/>')
     waves = []
     for i in range(8):
-        amp = 9 + i * 1.6
+        amp = 4 + i * .8
         ph = i * .55
         pts = " L".join(
-            f"{x},{278 + amp * math.sin(x / 74 + ph) + 3 * math.sin(x / 23 + ph * 2):.1f}"
+            f"{x},{122 + amp * math.sin(x / 74 + ph) + 3 * math.sin(x / 23 + ph * 2):.1f}"
             for x in range(0, w + 1, 8))
         waves.append(f'<path d="M{pts}" fill="none" stroke="{p["line"]}" '
                      f'stroke-width=".8" opacity="{.9 - i * .07:.2f}"/>')
-    serif = "Georgia, 'Times New Roman', serif"
     sans = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{OWNER}, certifications">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" aria-hidden="true">
 <defs><clipPath id="c"><rect width="{w}" height="{h}" rx="16"/></clipPath></defs>
 <g clip-path="url(#c)">
 <rect width="{w}" height="{h}" fill="{p["bg"]}"/>
 {chr(10).join(waves)}
 {chr(10).join(rosettes)}
 <circle cx="{cx}" cy="{cy}" r="9" fill="{p["seal"]}"/>
-<rect x="64" y="72" width="64" height="6" rx="3" fill="{p["rule"]}"/>
-<text x="64" y="128" font-family="{sans}" font-size="30" letter-spacing="7" fill="{p["sub"]}">CERTIFICATIONS</text>
-<text x="60" y="224" font-family="{serif}" font-size="104" font-weight="700" fill="{p["ink"]}">{OWNER}</text>
+<rect x="64" y="58" width="64" height="6" rx="3" fill="{p["rule"]}"/>
+<text x="64" y="104" font-family="{sans}" font-size="30" letter-spacing="7" fill="{p["sub"]}">CERTIFICATIONS</text>
 </g>
 </svg>
 '''

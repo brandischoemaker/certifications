@@ -70,15 +70,22 @@ class BuildTests(unittest.TestCase):
 
     def test_every_entry_links_to_verify_url(self):
         readme = (run_build(FIXTURE) / "README.md").read_text()
-        self.assertEqual(readme.count(">Verify</a>"), fixture_public_count())
+        self.assertNotIn(">Verify<", readme)
+        self.assertNotIn("<th align=\"left\">Verify", readme)
+        self.assertEqual(len(re.findall(r"<b><a href=\"https?://[^\"]+\">[^<]+</a></b>", readme)),
+                         fixture_public_count())
         self.assertIn("Issued&nbsp;14&nbsp;Mar&nbsp;2026", readme)
 
-    def test_verify_links_name_their_course(self):
+    def test_badge_images_are_linked(self):
         readme = (run_build(FIXTURE) / "README.md").read_text()
-        labels = re.findall(r'<a href="[^"]+" aria-label="([^"]+)">Verify</a>', readme)
-        self.assertEqual(len(labels), fixture_public_count())
-        self.assertEqual(len(set(labels)), len(labels))
-        self.assertIn("Verify Claude 101", labels)
+        linked = re.findall(r'<a href="https?://[^"]+"><img src="badges/', readme)
+        self.assertEqual(len(linked), len(re.findall(r'<img src="badges/', readme)))
+        self.assertGreater(len(linked), 0)
+
+    def test_latest_credential_label(self):
+        readme = (run_build(FIXTURE) / "README.md").read_text()
+        self.assertIn("latest%20credential-", readme)
+        self.assertNotIn("last updated", readme.lower())
 
     def test_text_h1_and_uniform_tables(self):
         readme = (run_build(FIXTURE) / "README.md").read_text()
