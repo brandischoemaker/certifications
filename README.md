@@ -1,9 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Brandi Schoemaker, certifications" width="100%">
+    <img src="assets/header-light.svg" alt="" width="100%">
   </picture>
 </p>
+
+# Brandi Schoemaker — Certifications
 
 <p align="center">
   <img alt="0 credentials" src="https://img.shields.io/badge/credentials-0-0F8B8D?style=for-the-badge&labelColor=14213D">

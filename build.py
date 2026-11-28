@@ -23,8 +23,7 @@ from urllib.parse import quote
 
 DEFAULT_ROOT = "/data/Projects/cert-runs/brandischoemaker"
 OWNER = "Brandi Schoemaker"
-COLUMNS = 3
-BADGE_WIDTH = 150
+BADGE_WIDTH = 64
 
 ISSUERS = {
     "anthropic": ("Anthropic Academy", "https://anthropic.skilljar.com"),
@@ -165,34 +164,35 @@ def badge_rel(slug, entry):
     return f"badges/{slug}/{img}"
 
 
-def cell(slug, entry, issuer):
-    course = esc(entry["course"])
+def verify_link(entry, course):
     url = safe_url(entry.get("url"))
+    if not url:
+        return ""
+    return f'<a href="{esc(url)}" aria-label="Verify {course}">Verify</a>'
+
+
+def credential_row(slug, entry, issuer):
+    course = esc(entry["course"])
     rel = badge_rel(slug, entry)
-    parts = []
+    badge = ""
     if rel:
-        img = (f'<img src="{esc(quote(rel))}" width="{BADGE_WIDTH}" '
+        badge = (f'<img src="{esc(quote(rel))}" width="{BADGE_WIDTH}" height="{BADGE_WIDTH}" '
                f'alt="{course}, {esc(issuer)} badge">')
-        parts.append(f'<a href="{esc(url)}">{img}</a>' if url else img)
-    parts.append(f"<b>{course}</b>")
-    issued = fmt_day(entry.get("issued"))
+    issued = esc(fmt_day(entry.get("issued"))).replace(" ", "&nbsp;")
+    title = f"<b>{course}</b>"
     if issued:
-        parts.append(f"<sub>Issued {esc(issued)}</sub>")
-    if url:
-        parts.append(f'<a href="{esc(url)}">Verify</a>')
-    inner = "<br>\n".join(parts)
-    width = 100 // COLUMNS
-    return f'<td align="center" valign="top" width="{width}%">\n{inner}\n</td>'
+        title += f"<br>Issued&nbsp;{issued}"
+    cells = [badge, title, verify_link(entry, course)]
+    return "<tr>\n" + "\n".join(f'<td valign="middle">{c}</td>' for c in cells) + "\n</tr>"
 
 
 def issuer_table(slug, entries, issuer):
-    rows = []
-    for i in range(0, len(entries), COLUMNS):
-        chunk = entries[i:i + COLUMNS]
-        cells = [cell(slug, e, issuer) for e in chunk]
-        cells += [f'<td width="{100 // COLUMNS}%"></td>'] * (COLUMNS - len(chunk))
-        rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
-    return "<table>\n" + "\n".join(rows) + "\n</table>"
+    heads = ["Badge", "Credential", "Verify"]
+    widths = ["", ' width="100%"', ""]
+    head = "<tr>\n" + "\n".join(
+        f'<th align="left"{w}>{h}</th>' for h, w in zip(heads, widths)) + "\n</tr>"
+    rows = [credential_row(slug, e, issuer) for e in entries]
+    return '<table width="100%">\n' + head + "\n" + "\n".join(rows) + "\n</table>"
 
 
 def plural(n, word):
@@ -210,9 +210,11 @@ def render_readme(found):
         '<p align="center">',
         '  <picture>',
         '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">',
-        f'    <img src="assets/header-light.svg" alt="{OWNER}, certifications" width="100%">',
+        f'    <img src="assets/header-light.svg" alt="" width="100%">',
         '  </picture>',
         '</p>',
+        '',
+        f'# {OWNER} — Certifications',
         '',
     ]
 

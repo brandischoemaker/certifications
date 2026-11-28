@@ -71,7 +71,21 @@ class BuildTests(unittest.TestCase):
     def test_every_entry_links_to_verify_url(self):
         readme = (run_build(FIXTURE) / "README.md").read_text()
         self.assertEqual(readme.count(">Verify</a>"), fixture_public_count())
-        self.assertIn("Issued 14 Mar 2026", readme)
+        self.assertIn("Issued&nbsp;14&nbsp;Mar&nbsp;2026", readme)
+
+    def test_verify_links_name_their_course(self):
+        readme = (run_build(FIXTURE) / "README.md").read_text()
+        labels = re.findall(r'<a href="[^"]+" aria-label="([^"]+)">Verify</a>', readme)
+        self.assertEqual(len(labels), fixture_public_count())
+        self.assertEqual(len(set(labels)), len(labels))
+        self.assertIn("Verify Claude 101", labels)
+
+    def test_text_h1_and_uniform_tables(self):
+        readme = (run_build(FIXTURE) / "README.md").read_text()
+        self.assertIn("\n# Brandi Schoemaker \u2014 Certifications\n", readme)
+        self.assertEqual(readme.count("<table width=\"100%\">"), 3)
+        self.assertEqual(len(set(re.findall(r'width="(\d+)" height="\d+"', readme))), 1)
+        self.assertNotIn("<td width", readme)
 
     def test_empty_state(self):
         root = Path(tempfile.mkdtemp())
