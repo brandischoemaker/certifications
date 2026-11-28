@@ -8,12 +8,83 @@
 # Brandi Schoemaker — Certifications
 
 <p align="center">
-  <img alt="17 credentials" src="https://img.shields.io/badge/credentials-17-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="3 issuers" src="https://img.shields.io/badge/issuers-3-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="32 credentials" src="https://img.shields.io/badge/credentials-32-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="4 issuers" src="https://img.shields.io/badge/issuers-4-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center"><a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
+<p align="center"><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
+
+## LangChain Academy
+
+<sub>15 credentials · <a href="https://academy.langchain.com">academy.langchain.com</a></sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="176">Badge</th>
+<th align="left" width="240">Credential</th>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/wdhscw3was"><img src="badges/langchain/wdhscw3was.jpg" width="113" height="80" alt="Autonomous Agent Improvement with LangSmith Engine, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/wdhscw3was">Autonomous Agent Improvement with LangSmith Engine</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/684ehqvm2e"><img src="badges/langchain/684ehqvm2e.jpg" width="113" height="80" alt="Building Reliable Agents with LangSmith, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/684ehqvm2e">Building Reliable Agents with LangSmith</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/wo9hwyjvqg"><img src="badges/langchain/wo9hwyjvqg.jpg" width="113" height="80" alt="dcode Essentials, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/wo9hwyjvqg">dcode Essentials</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/fa0dkexao8"><img src="badges/langchain/fa0dkexao8.jpg" width="113" height="80" alt="Introduction to Agent Observability &amp; Evaluations, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/fa0dkexao8">Introduction to Agent Observability &amp; Evaluations</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/r8cju4focn"><img src="badges/langchain/r8cju4focn.jpg" width="113" height="80" alt="Introduction to Deep Agents, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/r8cju4focn">Introduction to Deep Agents</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/5qyytcvree"><img src="badges/langchain/5qyytcvree.jpg" width="113" height="80" alt="Introduction to LangChain - Python, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/5qyytcvree">Introduction to LangChain - Python</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/df5ifzvrsi"><img src="badges/langchain/df5ifzvrsi.jpg" width="113" height="80" alt="Introduction to LangGraph - Python, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/df5ifzvrsi">Introduction to LangGraph - Python</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/tm43bknnxt"><img src="badges/langchain/tm43bknnxt.jpg" width="113" height="80" alt="Introduction to LangSmith Agent Server, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/tm43bknnxt">Introduction to LangSmith Agent Server</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/usa5ukzbjk"><img src="badges/langchain/usa5ukzbjk.jpg" width="113" height="80" alt="Project: Ambient Agents with LangGraph, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/usa5ukzbjk">Project: Ambient Agents with LangGraph</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/qwtpm4wrfv"><img src="badges/langchain/qwtpm4wrfv.jpg" width="113" height="80" alt="Project: Deep Research with LangGraph, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/qwtpm4wrfv">Project: Deep Research with LangGraph</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/dsekzfseup"><img src="badges/langchain/dsekzfseup.jpg" width="113" height="80" alt="Quickstart: LangChain Essentials - Python, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/dsekzfseup">Quickstart: LangChain Essentials - Python</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/r41o2zbhme"><img src="badges/langchain/r41o2zbhme.jpg" width="113" height="80" alt="Quickstart: LangChain Essentials - TypeScript, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/r41o2zbhme">Quickstart: LangChain Essentials - TypeScript</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/riuejnyrh0"><img src="badges/langchain/riuejnyrh0.jpg" width="113" height="80" alt="Quickstart: LangGraph Essentials - Python, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/riuejnyrh0">Quickstart: LangGraph Essentials - Python</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/og3jdmseoo"><img src="badges/langchain/og3jdmseoo.jpg" width="113" height="80" alt="Quickstart: LangGraph Essentials - TypeScript, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/og3jdmseoo">Quickstart: LangGraph Essentials - TypeScript</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://academy.langchain.com/certificates/2rnucawck4"><img src="badges/langchain/2rnucawck4.jpg" width="113" height="80" alt="Quickstart: LangSmith Essentials, LangChain Academy badge"></a></td>
+<td valign="middle"><b><a href="https://academy.langchain.com/certificates/2rnucawck4">Quickstart: LangSmith Essentials</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
 
 ## Neo4j GraphAcademy
 

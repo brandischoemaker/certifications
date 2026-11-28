@@ -1,5 +1,6 @@
 import json
 import re
+import struct
 import sys
 import tempfile
 import unittest
@@ -135,6 +136,12 @@ def png_bytes(w, h):
             + struct.pack(">I", zlib.crc32(b"IHDR" + ihdr)))
 
 
+def jpeg_bytes(w, h):
+    app0 = b"\xff\xe0" + struct.pack(">H", 16) + b"JFIF\x00" + b"\x01\x01\x00\x00\x01\x00\x01\x00\x00"
+    sof = b"\xff\xc0" + struct.pack(">H", 11) + b"\x08" + struct.pack(">HH", h, w) + b"\x01\x01\x11\x00"
+    return b"\xff\xd8" + app0 + sof + b"\xff\xda\x00\x02" + b"\xff\xd9"
+
+
 class ImageSizingTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -146,6 +153,14 @@ class ImageSizingTests(unittest.TestCase):
 
     def test_image_size_reads_png_ihdr(self):
         self.assertEqual(build.image_size(self.write("a.png", png_bytes(1200, 928))), (1200, 928))
+
+    def test_image_size_reads_jpeg_sof(self):
+        self.assertEqual(build.image_size(self.write("a.jpg", jpeg_bytes(1600, 1237))), (1600, 1237))
+
+    def test_truncated_jpeg_is_none(self):
+        data = jpeg_bytes(1600, 1237)
+        for cut in (2, 6, 20, len(data) - 12):
+            self.assertIsNone(build.image_size(self.write("t.jpg", data[:cut])))
 
     def test_unreadable_or_non_png_is_none(self):
         self.assertIsNone(build.image_size(self.write("b.png", b"GIF89a" + b"0" * 40)))

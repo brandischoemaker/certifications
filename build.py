@@ -169,16 +169,44 @@ def badge_rel(slug, entry):
     return f"badges/{slug}/{img}"
 
 
+def _jpeg_size(data):
+    """Walk JPEG markers to the first SOFn segment; None if absent/truncated."""
+    n, i = len(data), 2
+    while i + 4 <= n:
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker == 0xFF:
+            i += 1
+            continue
+        if marker in (0x01, 0xD8) or 0xD0 <= marker <= 0xD7:
+            i += 2
+            continue
+        if marker in (0xD9, 0xDA):
+            return None
+        seglen = struct.unpack(">H", data[i + 2:i + 4])[0]
+        if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+            if seglen < 7 or i + 9 > n:
+                return None
+            h, w = struct.unpack(">HH", data[i + 5:i + 9])
+            return (w, h) if w and h else None
+        i += 2 + seglen
+    return None
+
+
 def image_size(path):
-    """Return (width, height) from a PNG's IHDR, or None if unreadable/not PNG."""
+    """Return (width, height) of a PNG (IHDR) or JPEG (SOFn), else None."""
     try:
         with open(path, "rb") as fh:
-            head = fh.read(24)
+            data = fh.read()
     except OSError:
         return None
-    if len(head) < 24 or head[:8] != PNG_MAGIC or head[12:16] != b"IHDR":
+    if data[:2] == b"\xff\xd8":
+        return _jpeg_size(data)
+    if len(data) < 24 or data[:8] != PNG_MAGIC or data[12:16] != b"IHDR":
         return None
-    w, h = struct.unpack(">II", head[16:24])
+    w, h = struct.unpack(">II", data[16:24])
     return (w, h) if w and h else None
 
 
