@@ -1,0 +1,30 @@
+[
+  {
+    "course": "Claude 101",
+    "url": "https://verify.example.com/anthropic/anthropic-claude-101",
+    "issued": "2026-03-14",
+    "image": "anthropic-claude-101.png",
+    "public": true
+  },
+  {
+    "course": "Building with the Claude API",
+    "url": "https://verify.example.com/anthropic/anthropic-api",
+    "issued": "2026-04-02",
+    "image": "anthropic-api.png",
+    "public": true
+  },
+  {
+    "course": "Introduction to Model Context Protocol",
+    "url": "https://verify.example.com/anthropic/anthropic-mcp",
+    "issued": "2026-04-20",
+    "image": "anthropic-mcp.png",
+    "public": true
+  },
+  {
+    "course": "Draft course (private)",
+    "url": "https://verify.example.com/anthropic/anthropic-private",
+    "issued": "2026-04-21",
+    "image": "anthropic-private.png",
+    "public": false
+  }
+]

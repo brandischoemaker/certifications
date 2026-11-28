@@ -1,0 +1,9 @@
+[
+  {
+    "course": "Introduction to LangGraph",
+    "url": "https://verify.example.com/langchain/lc-langgraph",
+    "issued": "2026-05-05",
+    "image": "lc-langgraph.png",
+    "public": true
+  }
+]

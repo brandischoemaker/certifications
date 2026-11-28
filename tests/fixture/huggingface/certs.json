@@ -1,0 +1,16 @@
+[
+  {
+    "course": "Agents Course, Unit 1",
+    "url": "https://verify.example.com/huggingface/hf-agents",
+    "issued": "2026-02-09",
+    "image": "hf-agents.png",
+    "public": true
+  },
+  {
+    "course": "LLM Course: Fundamentals",
+    "url": "https://verify.example.com/huggingface/hf-llm",
+    "issued": "2026-01-22",
+    "image": "hf-llm.png",
+    "public": true
+  }
+]
