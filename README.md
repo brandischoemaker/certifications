@@ -8,12 +8,31 @@
 # Brandi Schoemaker — Certifications
 
 <p align="center">
-  <img alt="2 credentials" src="https://img.shields.io/badge/credentials-2-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="2 issuers" src="https://img.shields.io/badge/issuers-2-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="4 credentials" src="https://img.shields.io/badge/credentials-4-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="3 issuers" src="https://img.shields.io/badge/issuers-3-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center"><a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1) · <a href="#redis-university">Redis University</a> (1)</p>
+<p align="center"><a href="#anthropic-academy">Anthropic Academy</a> (2) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1) · <a href="#redis-university">Redis University</a> (1)</p>
+
+## Anthropic Academy
+
+<sub>2 credentials · <a href="https://anthropic.skilljar.com">anthropic.skilljar.com</a></sub>
+
+<table width="100%">
+<tr>
+<th align="left">Badge</th>
+<th align="left" width="100%">Credential</th>
+</tr>
+<tr>
+<td valign="middle"><a href="https://verify.skilljar.com/c/bpsz49gb6au6"><img src="badges/anthropic/introduction-to-agent-skills.png" width="64" height="64" alt="Introduction to agent skills, Anthropic Academy badge"></a></td>
+<td valign="middle"><b><a href="https://verify.skilljar.com/c/bpsz49gb6au6">Introduction to agent skills</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle"><a href="https://verify.skilljar.com/c/4ickcvsfvc4r"><img src="badges/anthropic/introduction-to-subagents.png" width="64" height="64" alt="Introduction to subagents, Anthropic Academy badge"></a></td>
+<td valign="middle"><b><a href="https://verify.skilljar.com/c/4ickcvsfvc4r">Introduction to subagents</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
 
 ## Neo4j GraphAcademy
 
