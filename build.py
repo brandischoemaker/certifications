@@ -16,6 +16,7 @@ import json
 import math
 import re
 import shutil
+import struct
 import sys
 from datetime import date
 from pathlib import Path
@@ -24,6 +25,10 @@ from urllib.parse import quote
 DEFAULT_ROOT = "/data/Projects/cert-runs/brandischoemaker"
 OWNER = "Brandi Schoemaker"
 BADGE_WIDTH = 64
+WIDE_RATIO = 1.25   # width/height above this is a landscape certificate
+WIDE_HEIGHT = 80    # fixed thumbnail height for wide certificates
+WIDE_MAX_WIDTH = 160
+PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 
 ISSUERS = {
     "anthropic": ("Anthropic Academy", "https://anthropic.skilljar.com"),
@@ -164,29 +169,62 @@ def badge_rel(slug, entry):
     return f"badges/{slug}/{img}"
 
 
-def credential_row(slug, entry, issuer):
+def image_size(path):
+    """Return (width, height) from a PNG's IHDR, or None if unreadable/not PNG."""
+    try:
+        with open(path, "rb") as fh:
+            head = fh.read(24)
+    except OSError:
+        return None
+    if len(head) < 24 or head[:8] != PNG_MAGIC or head[12:16] != b"IHDR":
+        return None
+    w, h = struct.unpack(">II", head[16:24])
+    return (w, h) if w and h else None
+
+
+def badge_dims(size):
+    """Display (width, height) for an image of the given pixel size.
+    Square-ish or unknown -> BADGE_WIDTH square; wide -> fixed height."""
+    if not size or size[0] / size[1] <= WIDE_RATIO:
+        return BADGE_WIDTH, BADGE_WIDTH
+    ratio = size[0] / size[1]
+    w = min(WIDE_MAX_WIDTH, round(WIDE_HEIGHT * ratio))
+    return w, round(w / ratio)
+
+
+def badge_size(slug, entry):
+    rel = badge_rel(slug, entry)
+    return badge_dims(image_size(entry["_src"] / entry["image"])) if rel else (0, 0)
+
+
+def credential_row(slug, entry, issuer, col_width=BADGE_WIDTH):
     course = esc(entry["course"])
     url = safe_url(entry.get("url"))
     link = (lambda inner: f'<a href="{esc(url)}">{inner}</a>') if url else (lambda inner: inner)
     rel = badge_rel(slug, entry)
     badge = ""
     if rel:
-        badge = link(f'<img src="{esc(quote(rel))}" width="{BADGE_WIDTH}" height="{BADGE_WIDTH}" '
+        bw, bh = badge_size(slug, entry)
+        badge = link(f'<img src="{esc(quote(rel))}" width="{bw}" height="{bh}" '
                      f'alt="{course}, {esc(issuer)} badge">')
     issued = esc(fmt_day(entry.get("issued"))).replace(" ", "&nbsp;")
     title = f"<b>{link(course)}</b>"
     if issued:
         title += f"<br>Issued&nbsp;{issued}"
-    cells = [badge, title]
-    return "<tr>\n" + "\n".join(f'<td valign="middle">{c}</td>' for c in cells) + "\n</tr>"
+    return ("<tr>\n"
+            f'<td valign="middle" width="{col_width}">{badge}</td>\n'
+            f'<td valign="middle">{title}</td>\n</tr>')
 
 
 def issuer_table(slug, entries, issuer):
+    # GitHub adds max-width:100% to images, so the badge column needs an explicit
+    # width or the 100%-wide Credential column squeezes thumbnails.
+    col = WIDE_MAX_WIDTH + 16 if any(badge_size(slug, e)[0] > BADGE_WIDTH for e in entries) else BADGE_WIDTH + 16
     heads = ["Badge", "Credential"]
-    widths = ["", ' width="100%"']
+    widths = [f' width="{col}"', ' width="240"']
     head = "<tr>\n" + "\n".join(
         f'<th align="left"{w}>{h}</th>' for h, w in zip(heads, widths)) + "\n</tr>"
-    rows = [credential_row(slug, e, issuer) for e in entries]
+    rows = [credential_row(slug, e, issuer, col) for e in entries]
     return '<table width="100%">\n' + head + "\n" + "\n".join(rows) + "\n</table>"
 
 
@@ -239,7 +277,7 @@ def render_readme(found):
         '',
     ]
     nav = " · ".join(
-        f'<a href="#{slugify(issuer_name(s))}">{esc(issuer_name(s))}</a> ({len(found[s])})'
+        f'<a href="#{slugify(issuer_name(s))}">{esc(issuer_name(s)).replace(" ", "&nbsp;")}</a>&nbsp;({len(found[s])})'
         for s in order)
     out += [f'<p align="center">{nav}</p>', '']
 
