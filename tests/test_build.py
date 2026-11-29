@@ -1,5 +1,6 @@
 import json
 import re
+import shutil
 import struct
 import sys
 import tempfile
@@ -197,6 +198,131 @@ class ImageSizingTests(unittest.TestCase):
         self.assertRegex(readme, r'wide\.png" width="142" height="80"')
         self.assertIn('sq.png" width="64" height="64"', readme)
         self.assertIn("Acme</a>&nbsp;(2)", readme)
+
+
+def mini_pdf(text="Certificate"):
+    objs = ["<< /Type /Catalog /Pages 2 0 R >>",
+            "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 4 0 R "
+            "/Resources << /Font << /F1 5 0 R >> >> >>"]
+    stream = f"BT /F1 40 Tf 100 300 Td ({text}) Tj ET"
+    objs += [f"<< /Length {len(stream)} >>\nstream\n{stream}\nendstream",
+             "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"]
+    out, offs = b"%PDF-1.4\n", []
+    for i, o in enumerate(objs, 1):
+        offs.append(len(out))
+        out += f"{i} 0 obj\n{o}\nendobj\n".encode()
+    xref = len(out)
+    out += f"xref\n0 {len(objs) + 1}\n0000000000 65535 f \n".encode()
+    out += b"".join(f"{o:010d} 00000 n \n".encode() for o in offs)
+    out += f"trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode()
+    return out
+
+
+def pdf_root():
+    root = Path(tempfile.mkdtemp())
+    (root / "aws").mkdir()
+    (root / "aws" / "a.pdf").write_bytes(mini_pdf("A"))
+    (root / "aws" / "b.pdf").write_bytes(mini_pdf("B"))
+    (root / "aws" / "h.pdf").write_bytes(mini_pdf("H"))
+    (root / "aws" / "c.png").write_bytes(png_bytes(10, 10))
+    (root / "aws" / "certs.json").write_text(json.dumps([
+        {"course": "Alpha", "url": None, "issued": "2026-11-28", "image": "a.png", "pdf": "a.pdf", "public": False},
+        {"course": "Bravo", "url": None, "issued": "2026-11-27", "image": "b.png", "public": False},
+        {"course": "Held", "url": None, "issued": "2026-11-27", "pdf": "h.pdf", "public": False, "held": "duplicate"},
+        {"course": "No file", "url": None, "issued": "2026-11-27", "image": "c.png", "public": False},
+        {"course": "Verified", "url": "https://v.test/1", "issued": "2026-11-26", "image": "c.png", "public": True},
+        {"course": "Missing pdf", "url": None, "issued": "2026-11-26", "pdf": "zzz.pdf", "public": False}]))
+    (root / "snowflake").mkdir()
+    (root / "snowflake" / "exec.pdf").write_bytes(mini_pdf("S"))
+    (root / "snowflake" / "certs.json").write_text(json.dumps([
+        {"course": "Executive AI", "url": None, "issued": "2026-11-28", "image": "exec.pdf", "public": False}]))
+    return root
+
+
+@unittest.skipUnless(shutil.which("pdftoppm"), "pdftoppm not installed")
+class PdfSectionTests(unittest.TestCase):
+    def test_inclusion_rules(self):
+        found = build.load_pdf_certs(pdf_root())
+        courses = {s: [e["course"] for e in v] for s, v in found.items()}
+        self.assertEqual(courses, {"aws": ["Alpha", "Bravo"], "snowflake": ["Executive AI"]})
+
+    def test_fixture_without_pdfs_has_no_pdf_section(self):
+        self.assertEqual(build.load_pdf_certs(FIXTURE), {})
+        out = run_build(FIXTURE)
+        self.assertFalse((out / "certificates").exists())
+        self.assertNotIn(build.PDF_SECTION, (out / "README.md").read_text())
+
+    def test_files_and_thumbnails_are_published(self):
+        out = run_build(pdf_root())
+        for rel in ["aws/a", "aws/b", "snowflake/exec"]:
+            self.assertEqual((out / f"certificates/{rel}.pdf").read_bytes()[:5], b"%PDF-")
+            self.assertEqual(build.image_size(out / f"certificates/{rel}.png"), (280, 217))
+            self.assertLess((out / f"certificates/{rel}.png").stat().st_size, 80_000)
+        self.assertFalse((out / "certificates/aws/h.pdf").exists())
+        self.assertFalse((out / "certificates/aws/h.png").exists())
+
+    def test_readme_counts_links_and_sections(self):
+        readme = (run_build(pdf_root()) / "README.md").read_text()
+        self.assertIn("verified%20credentials-1-", readme)
+        self.assertIn("certificate%20PDFs-3-", readme)
+        self.assertIn("total-4-", readme)
+        self.assertGreater(readme.index(f"# {build.PDF_SECTION}"), readme.index("v.test/1"))
+        self.assertIn("## AWS Skill Builder", readme)
+        self.assertIn("## Snowflake", readme)
+        self.assertIn('<b><a href="certificates/aws/a.pdf">Alpha</a></b>', readme)
+        self.assertIn('<a href="certificates/aws/a.pdf"><img src="certificates/aws/a.png"', readme)
+        self.assertNotIn("Held", readme)
+        self.assertNotIn("No file", readme)
+        self.assertIn('href="#aws-skill-builder-1">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(2)', readme)
+
+    def test_pdf_rows_never_link_the_private_url(self):
+        root = pdf_root()
+        rows = json.loads((root / "aws/certs.json").read_text())
+        rows[0]["url"] = "https://private.test/login"
+        (root / "aws/certs.json").write_text(json.dumps(rows))
+        self.assertNotIn("private.test", (run_build(root) / "README.md").read_text())
+
+    def test_pdf_output_is_deterministic_and_incremental(self):
+        root = pdf_root()
+        a, b = run_build(root), run_build(root)
+        files = sorted(p.relative_to(a).as_posix() for p in (a / "certificates").rglob("*") if p.is_file())
+        self.assertEqual(len(files), 6)
+        for rel in files + ["README.md"]:
+            self.assertEqual((a / rel).read_bytes(), (b / rel).read_bytes(), rel)
+        thumb = a / "certificates/aws/a.png"
+        before = thumb.stat().st_mtime_ns
+        build.build(root, a)
+        self.assertEqual(thumb.stat().st_mtime_ns, before)
+        self.assertEqual((a / "README.md").read_bytes(), (b / "README.md").read_bytes())
+
+    def test_stale_files_are_pruned(self):
+        root = pdf_root()
+        out = run_build(root)
+        (root / "aws/certs.json").write_text("[]")
+        build.build(root, out)
+        self.assertFalse((out / "certificates/aws").exists())
+        self.assertTrue((out / "certificates/snowflake/exec.pdf").exists())
+
+    def test_duplicate_issuer_anchors_are_numbered(self):
+        root = pdf_root()
+        (root / "snowflake/certs.json").write_text(json.dumps([
+            {"course": "V", "url": "https://v.test/s", "issued": "2026-01-01", "image": "", "public": True},
+            {"course": "Executive AI", "url": None, "issued": "2026-11-28", "image": "exec.pdf", "public": False}]))
+        readme = (run_build(root) / "README.md").read_text()
+        self.assertIn('href="#snowflake">Snowflake</a>&nbsp;(1)', readme)
+        self.assertIn('href="#snowflake-1">Snowflake</a>&nbsp;(1)', readme)
+
+    def test_oversized_badge_is_rerendered_from_its_pdf(self):
+        root = Path(tempfile.mkdtemp())
+        (root / "dd").mkdir()
+        (root / "dd/big.png").write_bytes(png_bytes(1638, 1157) + b"\0" * (build.BADGE_MAX_BYTES + 1))
+        (root / "dd/big.pdf").write_bytes(mini_pdf("D"))
+        (root / "dd/certs.json").write_text(json.dumps([
+            {"course": "Big", "url": "https://d.test/1", "issued": "2026-01-01", "image": "big.png", "public": True}]))
+        out = run_build(root)
+        self.assertLess((out / "badges/dd/big.png").stat().st_size, 80_000)
+        self.assertEqual(build.image_size(out / "badges/dd/big.png"), (320, 248))
 
 
 if __name__ == "__main__":

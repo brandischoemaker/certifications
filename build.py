@@ -7,8 +7,11 @@ Usage:
 ROOT holds one folder per platform, each with certs.json (array of
 {course, url, issued, image, public}) and the badge images it names.
 OUT is the repository checkout (default: the folder holding this script).
-Only entries with public == true are published. Output is a pure function of
-the input data, so a second run on the same data rewrites identical files.
+Entries with public == true are published with their verification links.
+Entries with public == false that have a certificate PDF (and no "held" field)
+are published in a second section, linking the PDF itself, with a small
+first-page thumbnail rendered by pdftoppm. Output is a pure function of the
+input data, so a second run on the same data rewrites identical files.
 """
 import argparse
 import html
@@ -17,7 +20,9 @@ import math
 import re
 import shutil
 import struct
+import subprocess
 import sys
+import tempfile
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
@@ -29,6 +34,11 @@ WIDE_RATIO = 1.25   # width/height above this is a landscape certificate
 WIDE_HEIGHT = 80    # fixed thumbnail height for wide certificates
 WIDE_MAX_WIDTH = 160
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
+PDF_SECTION = "Certificates of completion"
+PDF_THUMB_RENDER_W = 280    # pixels rendered by pdftoppm (2.5x the display width)
+PDF_THUMB_W = 112           # display width of a PDF thumbnail
+BADGE_RENDER_W = 320        # oversized badge PNGs are re-rendered from their PDF
+BADGE_MAX_BYTES = 300_000
 
 ISSUERS = {
     "anthropic": ("Anthropic Academy", "https://anthropic.skilljar.com"),
@@ -56,6 +66,8 @@ ISSUERS = {
     "datadog": ("Datadog Learning Center", "https://learn.datadoghq.com"),
     "fortinet": ("Fortinet Training Institute", "https://training.fortinet.com"),
     "greatlearning": ("Great Learning Academy", "https://www.mygreatlearning.com/academy"),
+    "aws": ("AWS Skill Builder", "https://skillbuilder.aws"),
+    "paloalto": ("Palo Alto Networks", "https://learn.paloaltonetworks.com"),
 }
 
 PALETTES = {
@@ -116,6 +128,63 @@ def load_public(root):
                                      str(r["course"]).casefold()))
             found[slug] = keep
     return found
+
+
+def _plain_name(value):
+    return isinstance(value, str) and value != "" and Path(value).name == value
+
+
+def pdf_source(row, folder):
+    """Path of the certificate PDF for a row: its `pdf` field, an `image` that is
+    itself a PDF, or a same-stem .pdf beside the image. None when there is none."""
+    img = row.get("image")
+    cands = [row.get("pdf")]
+    if _plain_name(img):
+        cands += [img if img.lower().endswith(".pdf") else None, Path(img).with_suffix(".pdf").name]
+    for name in cands:
+        if _plain_name(name) and name.lower().endswith(".pdf") and (folder / name).is_file():
+            return folder / name
+    return None
+
+
+def load_pdf_certs(root):
+    """Return {slug: [entry, ...]} for rows with public == false, a certificate PDF
+    and no `held` field. Each entry is tagged with _pdf (source path). Sorted like
+    load_public; a PDF listed twice in one folder appears once."""
+    root = Path(root)
+    found = {}
+    for certs_file in sorted(root.glob("*/certs.json")):
+        slug = certs_file.parent.name
+        try:
+            rows = json.loads(certs_file.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if not isinstance(rows, list):
+            continue
+        keep, seen = [], set()
+        for row in rows:
+            if not isinstance(row, dict) or row.get("public") is not False or "held" in row:
+                continue
+            if not str(row.get("course", "")).strip():
+                continue
+            pdf = pdf_source(row, certs_file.parent)
+            if pdf is None or pdf.name in seen:
+                continue
+            seen.add(pdf.name)
+            keep.append(dict(row, _src=certs_file.parent, _pdf=pdf))
+        if keep:
+            keep.sort(key=lambda r: (_neg_ordinal(r.get("issued")),
+                                     str(r["course"]).casefold()))
+            found[slug] = keep
+    return found
+
+
+def pdf_rel(slug, entry):
+    return f"certificates/{slug}/{entry['_pdf'].name}"
+
+
+def thumb_rel(slug, entry):
+    return f"certificates/{slug}/{entry['_pdf'].stem}.png"
 
 
 def _neg_ordinal(issued):
@@ -225,19 +294,26 @@ def badge_dims(size):
     return w, round(w / ratio)
 
 
-def badge_size(slug, entry):
+def badge_size(slug, entry, out=None):
+    """Display size of the badge. Measures the published copy when OUT holds it
+    (it may have been re-rendered), else the source image."""
     rel = badge_rel(slug, entry)
-    return badge_dims(image_size(entry["_src"] / entry["image"])) if rel else (0, 0)
+    if not rel:
+        return 0, 0
+    path = entry["_src"] / entry["image"]
+    if out is not None and (Path(out) / rel).is_file():
+        path = Path(out) / rel
+    return badge_dims(image_size(path))
 
 
-def credential_row(slug, entry, issuer, col_width=BADGE_WIDTH):
+def credential_row(slug, entry, issuer, col_width=BADGE_WIDTH, out=None):
     course = esc(entry["course"])
     url = safe_url(entry.get("url"))
     link = (lambda inner: f'<a href="{esc(url)}">{inner}</a>') if url else (lambda inner: inner)
     rel = badge_rel(slug, entry)
     badge = ""
     if rel:
-        bw, bh = badge_size(slug, entry)
+        bw, bh = badge_size(slug, entry, out)
         badge = link(f'<img src="{esc(quote(rel))}" width="{bw}" height="{bh}" '
                      f'alt="{course}, {esc(issuer)} badge">')
     issued = esc(fmt_day(entry.get("issued"))).replace(" ", "&nbsp;")
@@ -249,15 +325,15 @@ def credential_row(slug, entry, issuer, col_width=BADGE_WIDTH):
             f'<td valign="middle">{title}</td>\n</tr>')
 
 
-def issuer_table(slug, entries, issuer):
+def issuer_table(slug, entries, issuer, out=None):
     # GitHub adds max-width:100% to images, so the badge column needs an explicit
     # width or the 100%-wide Credential column squeezes thumbnails.
-    col = WIDE_MAX_WIDTH + 16 if any(badge_size(slug, e)[0] > BADGE_WIDTH for e in entries) else BADGE_WIDTH + 16
+    col = WIDE_MAX_WIDTH + 16 if any(badge_size(slug, e, out)[0] > BADGE_WIDTH for e in entries) else BADGE_WIDTH + 16
     heads = ["Badge", "Credential"]
     widths = [f' width="{col}"', ' width="240"']
     head = "<tr>\n" + "\n".join(
         f'<th align="left"{w}>{h}</th>' for h, w in zip(heads, widths)) + "\n</tr>"
-    rows = [credential_row(slug, e, issuer, col) for e in entries]
+    rows = [credential_row(slug, e, issuer, col, out) for e in entries]
     return '<table width="100%">\n' + head + "\n" + "\n".join(rows) + "\n</table>"
 
 
@@ -265,14 +341,46 @@ def plural(n, word):
     return f"{n} {word}" + ("" if n == 1 else "s")
 
 
-def render_readme(found):
+def pdf_row(slug, entry, issuer, col_width, out=None):
+    course = esc(entry["course"])
+    pdf = esc(quote(pdf_rel(slug, entry)))
+    thumb = thumb_rel(slug, entry)
+    img = ""
+    if out is not None and (Path(out) / thumb).is_file():
+        size = image_size(Path(out) / thumb)
+        w = PDF_THUMB_W
+        h = round(w * size[1] / size[0]) if size else round(w * 0.78)
+        img = (f'<a href="{pdf}"><img src="{esc(quote(thumb))}" width="{w}" height="{h}" '
+               f'alt="{course}, {esc(issuer)} certificate (PDF)"></a>')
+    issued = esc(fmt_day(entry.get("issued"))).replace(" ", "&nbsp;")
+    title = f'<b><a href="{pdf}">{course}</a></b>'
+    if issued:
+        title += f"<br>Issued&nbsp;{issued}"
+    return ("<tr>\n"
+            f'<td valign="middle" width="{col_width}">{img}</td>\n'
+            f'<td valign="middle">{title}</td>\n</tr>')
+
+
+def pdf_table(slug, entries, issuer, out=None):
+    col = PDF_THUMB_W + 16
+    head = ("<tr>\n"
+            f'<th align="left" width="{col}">Certificate</th>\n'
+            '<th align="left" width="560">Course</th>\n</tr>')
+    rows = [pdf_row(slug, e, issuer, col, out) for e in entries]
+    return '<table width="100%">\n' + head + "\n" + "\n".join(rows) + "\n</table>"
+
+
+def render_readme(found, pdf_found=None, out=None):
+    pdf_found = pdf_found or {}
     order = sorted_issuers(found)
+    pdf_order = sorted_issuers(pdf_found)
     total = sum(len(v) for v in found.values())
-    dates = [d for v in found.values() for e in v
+    pdf_total = sum(len(v) for v in pdf_found.values())
+    dates = [d for grp in (found, pdf_found) for v in grp.values() for e in v
              if (d := parse_date(e.get("issued")))]
     updated = fmt_month(max(dates)) if dates else "soon"
 
-    out = [
+    out_lines = [
         '<p align="center">',
         '  <picture>',
         '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">',
@@ -283,9 +391,10 @@ def render_readme(found):
         f'# {OWNER} — Certifications',
         '',
     ]
+    o = out_lines
 
-    if total == 0:
-        out += [
+    if total + pdf_total == 0:
+        o += [
             '<p align="center">',
             f'  <img alt="0 credentials" src="{shield("credentials", "0")}">',
             f'  <img alt="Status: on the way" src="{shield("status", "on the way", "4A5A73")}">',
@@ -299,20 +408,50 @@ def render_readme(found):
             '</p>',
             '',
         ]
-        return "\n".join(out).rstrip() + "\n"
+        return "\n".join(o).rstrip() + "\n"
 
-    out += [
-        '<p align="center">',
-        f'  <img alt="{plural(total, "credential")}" src="{shield("credentials", str(total))}">',
-        f'  <img alt="{plural(len(order), "issuer")}" src="{shield("issuers", str(len(order)))}">',
-        f'  <img alt="Latest credential {updated}" src="{shield("latest credential", updated)}">',
-        '</p>',
-        '',
-    ]
-    nav = " · ".join(
-        f'<a href="#{slugify(issuer_name(s))}">{esc(issuer_name(s)).replace(" ", "&nbsp;")}</a>&nbsp;({len(found[s])})'
-        for s in order)
-    out += [f'<p align="center">{nav}</p>', '']
+    # GitHub numbers repeated heading anchors (-1, -2); mirror that in document order.
+    seen = {}
+
+    def anchor(name):
+        base = slugify(name)
+        n = seen.get(base, 0)
+        seen[base] = n + 1
+        return base if n == 0 else f"{base}-{n}"
+
+    v_anchor = {s: anchor(issuer_name(s)) for s in order}
+    sec_anchor = anchor(PDF_SECTION) if pdf_total else None
+    p_anchor = {s: anchor(issuer_name(s)) for s in pdf_order}
+
+    def nav(slugs, groups, anchors):
+        return " · ".join(
+            f'<a href="#{anchors[s]}">{esc(issuer_name(s)).replace(" ", "&nbsp;")}</a>&nbsp;({len(groups[s])})'
+            for s in slugs)
+
+    if pdf_total:
+        o += [
+            '<p align="center">',
+            f'  <img alt="{total} verified credentials" src="{shield("verified credentials", str(total))}">',
+            f'  <img alt="{plural(pdf_total, "certificate PDF")}" src="{shield("certificate PDFs", str(pdf_total), "6B7A99")}">',
+            f'  <img alt="{total + pdf_total} certificates in total" src="{shield("total", str(total + pdf_total), "14213D")}">',
+            f'  <img alt="Latest credential {updated}" src="{shield("latest credential", updated)}">',
+            '</p>',
+            '',
+        ]
+        if total:
+            o += [f'<p align="center"><strong>Verified at the issuer</strong><br>{nav(order, found, v_anchor)}</p>', '']
+        o += [f'<p align="center"><strong>Certificates of completion (PDF)</strong><br>'
+              f'{nav(pdf_order, pdf_found, p_anchor)}</p>', '']
+    else:
+        o += [
+            '<p align="center">',
+            f'  <img alt="{plural(total, "credential")}" src="{shield("verified credentials", str(total))}">',
+            f'  <img alt="{plural(len(order), "issuer")}" src="{shield("issuers", str(len(order)))}">',
+            f'  <img alt="Latest credential {updated}" src="{shield("latest credential", updated)}">',
+            '</p>',
+            '',
+            f'<p align="center">{nav(order, found, v_anchor)}</p>', '',
+        ]
 
     for slug in order:
         name = issuer_name(slug)
@@ -321,15 +460,33 @@ def render_readme(found):
         meta = plural(len(entries), "credential")
         if site:
             meta += f' · <a href="{esc(site)}">{esc(re.sub(r"^https?://", "", site))}</a>'
-        out += [f"## {name}", '', f"<sub>{meta}</sub>", '',
-                issuer_table(slug, entries, name), '']
+        o += [f"## {name}", '', f"<sub>{meta}</sub>", '',
+              issuer_table(slug, entries, name, out), '']
 
-    out += [
-        '---', '',
-        '<p align="center"><sub>Every badge and course title links to the issuer\'s own verification page, '
-        'so each credential can be checked at the source.</sub></p>',
-    ]
-    return "\n".join(out).rstrip() + "\n"
+    if total:
+        o += [
+            '---', '',
+            '<p align="center"><sub>Every badge and course title links to the issuer\'s own verification page, '
+            'so each credential can be checked at the source.</sub></p>', '',
+        ]
+
+    if pdf_total:
+        o += [
+            f"# {PDF_SECTION}", '',
+            '<p>These issuers don\'t offer a public verification page, so the certificate PDF '
+            'itself is linked instead. Each one shows the course and completion date.</p>', '',
+        ]
+        for slug in pdf_order:
+            name = issuer_name(slug)
+            entries = pdf_found[slug]
+            site = issuer_site(slug)
+            meta = plural(len(entries), "certificate")
+            if site:
+                meta += f' · <a href="{esc(site)}">{esc(re.sub(r"^https?://", "", site))}</a>'
+            o += [f"## {name}", '', f"<sub>{meta}</sub>", '',
+                  pdf_table(slug, entries, name, out), '']
+
+    return "\n".join(o).rstrip() + "\n"
 
 
 # --------------------------------------------------------------- header
@@ -384,9 +541,55 @@ def header_svg(mode):
 
 # ----------------------------------------------------------------- main
 
+def make_thumb(pdf, dest, width):
+    """Render page 1 of PDF to a PNG DEST of the given pixel width. Skipped when
+    DEST is already newer than the PDF. Returns True when DEST exists afterwards."""
+    pdf, dest = Path(pdf), Path(dest)
+    if dest.is_file() and dest.stat().st_mtime >= pdf.stat().st_mtime:
+        return True
+    tool = shutil.which("pdftoppm")
+    if not tool:
+        return dest.is_file()
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        stem = Path(tmp) / "t"
+        res = subprocess.run([tool, "-png", "-singlefile", "-f", "1", "-l", "1",
+                              "-scale-to-x", str(width), "-scale-to-y", "-1",
+                              str(pdf), str(stem)], capture_output=True)
+        if res.returncode != 0 or not stem.with_suffix(".png").is_file():
+            return dest.is_file()
+        shutil.move(str(stem.with_suffix(".png")), dest)
+    return True
+
+
+def sync_pdfs(out, pdf_found):
+    """Copy certificate PDFs and their thumbnails into OUT/certificates and drop
+    anything there that is no longer listed. Files are only rewritten when stale."""
+    cert_root = out / "certificates"
+    keep = set()
+    for slug, entries in pdf_found.items():
+        for e in entries:
+            pdf_dest, thumb_dest = out / pdf_rel(slug, e), out / thumb_rel(slug, e)
+            keep |= {pdf_dest, thumb_dest}
+            pdf_dest.parent.mkdir(parents=True, exist_ok=True)
+            src = e["_pdf"]
+            if not pdf_dest.is_file() or pdf_dest.read_bytes() != src.read_bytes():
+                shutil.copy2(src, pdf_dest)
+            make_thumb(pdf_dest, thumb_dest, PDF_THUMB_RENDER_W)
+    if cert_root.exists():
+        for f in sorted(cert_root.rglob("*"), reverse=True):
+            if f.is_file() and f not in keep:
+                f.unlink()
+            elif f.is_dir() and not any(f.iterdir()):
+                f.rmdir()
+        if not any(cert_root.iterdir()):
+            cert_root.rmdir()
+
+
 def build(root=DEFAULT_ROOT, out=None):
     out = Path(out) if out else Path(__file__).resolve().parent
     found = load_public(root)
+    pdf_found = load_pdf_certs(root)
 
     badges = out / "badges"
     if badges.exists():
@@ -395,9 +598,15 @@ def build(root=DEFAULT_ROOT, out=None):
         for e in entries:
             rel = badge_rel(slug, e)
             if rel:
-                dest = out / rel
+                src, dest = e["_src"] / e["image"], out / rel
                 dest.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(e["_src"] / e["image"], dest)
+                twin = src.with_suffix(".pdf")
+                if (src.suffix.lower() == ".png" and src.stat().st_size > BADGE_MAX_BYTES
+                        and twin.is_file() and make_thumb(twin, dest, BADGE_RENDER_W)):
+                    continue
+                shutil.copyfile(src, dest)
+
+    sync_pdfs(out, pdf_found)
 
     assets = out / "assets"
     assets.mkdir(parents=True, exist_ok=True)
@@ -405,8 +614,8 @@ def build(root=DEFAULT_ROOT, out=None):
         (assets / f"header-{mode}.svg").write_text(header_svg(mode), encoding="utf-8")
 
     readme = out / "README.md"
-    readme.write_text(render_readme(found), encoding="utf-8", newline="\n")
-    return found
+    readme.write_text(render_readme(found, pdf_found, out), encoding="utf-8", newline="\n")
+    return found, pdf_found
 
 
 def main(argv=None):
@@ -414,9 +623,11 @@ def main(argv=None):
     ap.add_argument("--root", default=DEFAULT_ROOT)
     ap.add_argument("--out", default=None)
     args = ap.parse_args(argv)
-    found = build(args.root, args.out)
+    found, pdf_found = build(args.root, args.out)
     total = sum(len(v) for v in found.values())
-    print(f"{plural(total, 'credential')} from {plural(len(found), 'issuer')}")
+    pdfs = sum(len(v) for v in pdf_found.values())
+    print(f"{total} verified + {pdfs} PDF = {total + pdfs} certificates from "
+          f"{plural(len(set(found) | set(pdf_found)), 'issuer')}")
     return 0
 
 
