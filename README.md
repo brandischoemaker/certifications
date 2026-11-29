@@ -8,15 +8,15 @@
 # Brandi Schoemaker — Certifications
 
 <p align="center">
-  <img alt="42 verified credentials" src="https://img.shields.io/badge/verified%20credentials-42-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="114 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-114-6B7A99?style=for-the-badge&labelColor=14213D">
-  <img alt="156 certificates in total" src="https://img.shields.io/badge/total-156-14213D?style=for-the-badge&labelColor=14213D">
+  <img alt="43 verified credentials" src="https://img.shields.io/badge/verified%20credentials-43-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="116 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-116-6B7A99?style=for-the-badge&labelColor=14213D">
+  <img alt="159 certificates in total" src="https://img.shields.io/badge/total-159-14213D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#google-cloud-skills-boost">Google&nbsp;Cloud&nbsp;Skills&nbsp;Boost</a>&nbsp;(2) · <a href="#simplilearn">Simplilearn</a>&nbsp;(2) · <a href="#iugenai">Iugenai</a>&nbsp;(1) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1) · <a href="#sas">Sas</a>&nbsp;(1)</p>
+<p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#simplilearn">Simplilearn</a>&nbsp;(3) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#google-cloud-skills-boost">Google&nbsp;Cloud&nbsp;Skills&nbsp;Boost</a>&nbsp;(2) · <a href="#iugenai">Iugenai</a>&nbsp;(1) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1) · <a href="#sas">Sas</a>&nbsp;(1)</p>
 
-<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(106) · <a href="#uipath">Uipath</a>&nbsp;(4) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#openlearn">Openlearn</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
+<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(106) · <a href="#uipath">Uipath</a>&nbsp;(6) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#openlearn">Openlearn</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
 
 ## LangChain Academy
 
@@ -183,6 +183,29 @@
 </tr>
 </table>
 
+## Simplilearn
+
+<sub>3 credentials</sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="80">Badge</th>
+<th align="left" width="240">Credential</th>
+</tr>
+<tr>
+<td valign="middle" width="80"><a href="https://certificates.simplicdn.net/share/11095215_11441848_1795933926039.pdf"><img src="badges/simplilearn/ai-introduction-certificate.pdf" width="64" height="64" alt="Introduction to Artificial Intelligence, Simplilearn badge"></a></td>
+<td valign="middle"><b><a href="https://certificates.simplicdn.net/share/11095215_11441848_1795933926039.pdf">Introduction to Artificial Intelligence</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="80"><a href="https://certificates.simplicdn.net/share/11095027_11441848_1795930021608.pdf"><img src="badges/simplilearn/responsible-ai-certificate.pdf" width="64" height="64" alt="Introduction to Responsible AI, Simplilearn badge"></a></td>
+<td valign="middle"><b><a href="https://certificates.simplicdn.net/share/11095027_11441848_1795930021608.pdf">Introduction to Responsible AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="80"><a href="https://certificates.simplicdn.net/share/11095426_11441848_1795937555748.pdf"><img src="badges/simplilearn/prompt-chatgpt-certificate.pdf" width="64" height="64" alt="Prompt Engineering with ChatGPT, Simplilearn badge"></a></td>
+<td valign="middle"><b><a href="https://certificates.simplicdn.net/share/11095426_11441848_1795937555748.pdf">Prompt Engineering with ChatGPT</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
+
 ## Anthropic Academy
 
 <sub>2 credentials · <a href="https://anthropic.skilljar.com">anthropic.skilljar.com</a></sub>
@@ -218,25 +241,6 @@
 <tr>
 <td valign="middle" width="176"><a href="https://www.skills.google/public_profiles/650f79e2-7122-45f2-950d-dca98dbe5ecb/badges/29999369"><img src="badges/googleskills/badge-29999369.png" width="154" height="80" alt="Responsible AI: Applying AI Principles with Google Cloud, Google Cloud Skills Boost badge"></a></td>
 <td valign="middle"><b><a href="https://www.skills.google/public_profiles/650f79e2-7122-45f2-950d-dca98dbe5ecb/badges/29999369">Responsible AI: Applying AI Principles with Google Cloud</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-</table>
-
-## Simplilearn
-
-<sub>2 credentials</sub>
-
-<table width="100%">
-<tr>
-<th align="left" width="80">Badge</th>
-<th align="left" width="240">Credential</th>
-</tr>
-<tr>
-<td valign="middle" width="80"><a href="https://certificates.simplicdn.net/share/11095215_11441848_1795933926039.pdf"><img src="badges/simplilearn/ai-introduction-certificate.pdf" width="64" height="64" alt="Introduction to Artificial Intelligence, Simplilearn badge"></a></td>
-<td valign="middle"><b><a href="https://certificates.simplicdn.net/share/11095215_11441848_1795933926039.pdf">Introduction to Artificial Intelligence</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="80"><a href="https://certificates.simplicdn.net/share/11095027_11441848_1795930021608.pdf"><img src="badges/simplilearn/responsible-ai-certificate.pdf" width="64" height="64" alt="Introduction to Responsible AI, Simplilearn badge"></a></td>
-<td valign="middle"><b><a href="https://certificates.simplicdn.net/share/11095027_11441848_1795930021608.pdf">Introduction to Responsible AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 </table>
 
@@ -730,7 +734,7 @@
 
 ## Uipath
 
-<sub>4 certificates</sub>
+<sub>6 certificates</sub>
 
 <table width="100%">
 <tr>
@@ -748,6 +752,14 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf"><img src="certificates/uipath/mapping-the-work-with-uipath-cartographer.png" width="112" height="79" alt="Mapping the work with UiPath Cartographer, Uipath certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf">Mapping the work with UiPath Cartographer</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/uipath/performance-testing-with-uipath-test-cloud.pdf"><img src="certificates/uipath/performance-testing-with-uipath-test-cloud.png" width="112" height="79" alt="Performance Testing With UiPath Test Cloud, Uipath certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/uipath/performance-testing-with-uipath-test-cloud.pdf">Performance Testing With UiPath Test Cloud</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/uipath/uipath-business-automation-platform-202310-release.pdf"><img src="certificates/uipath/uipath-business-automation-platform-202310-release.png" width="112" height="79" alt="UiPath Business Automation Platform 2023.10 Release, Uipath certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/uipath/uipath-business-automation-platform-202310-release.pdf">UiPath Business Automation Platform 2023.10 Release</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/uipath/uipath-platform-technical-updates-march-2026-for-customers.pdf"><img src="certificates/uipath/uipath-platform-technical-updates-march-2026-for-customers.png" width="112" height="79" alt="UiPath Platform March 2026 updates, Uipath certificate (PDF)"></a></td>
