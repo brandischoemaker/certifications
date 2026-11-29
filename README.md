@@ -8,15 +8,15 @@
 # Brandi Schoemaker — Certifications
 
 <p align="center">
-  <img alt="39 verified credentials" src="https://img.shields.io/badge/verified%20credentials-39-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="95 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-95-6B7A99?style=for-the-badge&labelColor=14213D">
-  <img alt="134 certificates in total" src="https://img.shields.io/badge/total-134-14213D?style=for-the-badge&labelColor=14213D">
+  <img alt="40 verified credentials" src="https://img.shields.io/badge/verified%20credentials-40-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="113 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-113-6B7A99?style=for-the-badge&labelColor=14213D">
+  <img alt="153 certificates in total" src="https://img.shields.io/badge/total-153-14213D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#google-cloud-skills-boost">Google&nbsp;Cloud&nbsp;Skills&nbsp;Boost</a>&nbsp;(2) · <a href="#iugenai">Iugenai</a>&nbsp;(1) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
+<p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#google-cloud-skills-boost">Google&nbsp;Cloud&nbsp;Skills&nbsp;Boost</a>&nbsp;(2) · <a href="#iugenai">Iugenai</a>&nbsp;(1) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1) · <a href="#simplilearn">Simplilearn</a>&nbsp;(1)</p>
 
-<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(89) · <a href="#uipath">Uipath</a>&nbsp;(2) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#openlearn">Openlearn</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
+<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(106) · <a href="#uipath">Uipath</a>&nbsp;(3) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#openlearn">Openlearn</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
 
 ## LangChain Academy
 
@@ -251,6 +251,21 @@
 </tr>
 </table>
 
+## Simplilearn
+
+<sub>1 credential</sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="80">Badge</th>
+<th align="left" width="240">Credential</th>
+</tr>
+<tr>
+<td valign="middle" width="80"><a href="https://certificates.simplicdn.net/share/11095027_11441848_1795930021608.pdf"><img src="badges/simplilearn/responsible-ai-certificate.pdf" width="64" height="64" alt="Introduction to Responsible AI, Simplilearn badge"></a></td>
+<td valign="middle"><b><a href="https://certificates.simplicdn.net/share/11095027_11441848_1795930021608.pdf">Introduction to Responsible AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
+
 ---
 
 <p align="center"><sub>Every badge and course title links to the issuer's own verification page, so each credential can be checked at the source.</sub></p>
@@ -261,7 +276,7 @@
 
 ## AWS Skill Builder
 
-<sub>89 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
+<sub>106 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
 
 <table width="100%">
 <tr>
@@ -270,365 +285,433 @@
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/accelerate-generative-ai-inference-on-amazon-sagemaker-ai-with-g7e-instances.pdf"><img src="certificates/aws/accelerate-generative-ai-inference-on-amazon-sagemaker-ai-with-g7e-instances.png" width="112" height="87" alt="Accelerate Generative AI Inference on Amazon SageMaker AI with G7e Instances, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/accelerate-generative-ai-inference-on-amazon-sagemaker-ai-with-g7e-instances.pdf">Accelerate Generative AI Inference on Amazon SageMaker AI with G7e Instances</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/accelerate-generative-ai-inference-on-amazon-sagemaker-ai-with-g7e-instances.pdf">Accelerate Generative AI Inference on Amazon SageMaker AI with G7e Instances</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/accelerating-generative-ai-development-with-fully-managed-mlflow-3-0-on-amazon-sagemaker-ai.pdf"><img src="certificates/aws/accelerating-generative-ai-development-with-fully-managed-mlflow-3-0-on-amazon-sagemaker-ai.png" width="112" height="87" alt="Accelerating generative AI development with fully managed MLflow 3.0 on Amazon SageMaker AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/accelerating-generative-ai-development-with-fully-managed-mlflow-3-0-on-amazon-sagemaker-ai.pdf">Accelerating generative AI development with fully managed MLflow 3.0 on Amazon SageMaker AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/accelerating-generative-ai-development-with-fully-managed-mlflow-3-0-on-amazon-sagemaker-ai.pdf">Accelerating generative AI development with fully managed MLflow 3.0 on Amazon SageMaker AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/agentic-ai-simply-explained.pdf"><img src="certificates/aws/agentic-ai-simply-explained.png" width="112" height="87" alt="Agentic AI Simply Explained, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/agentic-ai-simply-explained.pdf">Agentic AI Simply Explained</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/agentic-ai-simply-explained.pdf">Agentic AI Simply Explained</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/ai-agent-guardrails-for-production-on-aws-databases-for-ai.pdf"><img src="certificates/aws/ai-agent-guardrails-for-production-on-aws-databases-for-ai.png" width="112" height="87" alt="AI Agent Guardrails for Production on AWS | Databases for AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/ai-agent-guardrails-for-production-on-aws-databases-for-ai.pdf">AI Agent Guardrails for Production on AWS | Databases for AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/ai-agent-guardrails-for-production-on-aws-databases-for-ai.pdf">AI Agent Guardrails for Production on AWS | Databases for AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/ai-language-service-learning-plan.pdf"><img src="certificates/aws/ai-language-service-learning-plan.png" width="112" height="87" alt="AI Language Service Learning Plan, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/ai-language-service-learning-plan.pdf">AI Language Service Learning Plan</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/ai-traffic-monetization-implementing-pay-per-access-for-ai-agents.pdf"><img src="certificates/aws/ai-traffic-monetization-implementing-pay-per-access-for-ai-agents.png" width="112" height="87" alt="AI Traffic Monetization - Implementing Pay-Per-Access For AI Agents, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/ai-traffic-monetization-implementing-pay-per-access-for-ai-agents.pdf">AI Traffic Monetization - Implementing Pay-Per-Access For AI Agents</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/ai-traffic-monetization-implementing-pay-per-access-for-ai-agents.pdf">AI Traffic Monetization - Implementing Pay-Per-Access For AI Agents</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-bedrock-getting-started.pdf"><img src="certificates/aws/amazon-bedrock-getting-started.png" width="112" height="87" alt="Amazon Bedrock Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/amazon-bedrock-getting-started.pdf">Amazon Bedrock Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/amazon-bedrock-getting-started.pdf">Amazon Bedrock Getting Started</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-connect-ai-customer-engagement.pdf"><img src="certificates/aws/amazon-connect-ai-customer-engagement.png" width="112" height="87" alt="Amazon Connect AI Customer Engagement, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/amazon-connect-ai-customer-engagement.pdf">Amazon Connect AI Customer Engagement</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/amazon-connect-ai-customer-engagement.pdf">Amazon Connect AI Customer Engagement</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-emr-getting-started.pdf"><img src="certificates/aws/amazon-emr-getting-started.png" width="112" height="87" alt="Amazon EMR Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/amazon-emr-getting-started.pdf">Amazon EMR Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/amazon-emr-getting-started.pdf">Amazon EMR Getting Started</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-lex-getting-started.pdf"><img src="certificates/aws/amazon-lex-getting-started.png" width="112" height="87" alt="Amazon Lex Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/amazon-lex-getting-started.pdf">Amazon Lex Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/amazon-lex-getting-started.pdf">Amazon Lex Getting Started</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-sagemaker-ai-getting-started.pdf"><img src="certificates/aws/amazon-sagemaker-ai-getting-started.png" width="112" height="87" alt="Amazon SageMaker AI Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/amazon-sagemaker-ai-getting-started.pdf">Amazon SageMaker AI Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/amazon-sagemaker-ai-getting-started.pdf">Amazon SageMaker AI Getting Started</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-sagemaker-ai-now-supports-optimized-generative-ai-inference-recommendations.pdf"><img src="certificates/aws/amazon-sagemaker-ai-now-supports-optimized-generative-ai-inference-recommendations.png" width="112" height="87" alt="Amazon SageMaker AI now supports optimized generative AI inference recommendations, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/amazon-sagemaker-ai-now-supports-optimized-generative-ai-inference-recommendations.pdf">Amazon SageMaker AI now supports optimized generative AI inference recommendations</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/amazon-sagemaker-ai-now-supports-optimized-generative-ai-inference-recommendations.pdf">Amazon SageMaker AI now supports optimized generative AI inference recommendations</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-transcribe-getting-started.pdf"><img src="certificates/aws/amazon-transcribe-getting-started.png" width="112" height="87" alt="Amazon Transcribe Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/amazon-transcribe-getting-started.pdf">Amazon Transcribe Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/amazon-transcribe-getting-started.pdf">Amazon Transcribe Getting Started</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/an-executive-s-guide-to-generative-ai-success.pdf"><img src="certificates/aws/an-executive-s-guide-to-generative-ai-success.png" width="112" height="87" alt="An Executive&#x27;s Guide to Generative AI Success, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/an-executive-s-guide-to-generative-ai-success.pdf">An Executive&#x27;s Guide to Generative AI Success</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/an-executive-s-guide-to-generative-ai-success.pdf">An Executive&#x27;s Guide to Generative AI Success</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/architecting-offline-first-generative-ai-applications-for-edge-deployments-using-aws-services.pdf"><img src="certificates/aws/architecting-offline-first-generative-ai-applications-for-edge-deployments-using-aws-services.png" width="112" height="87" alt="Architecting offline-first generative AI applications for edge deployments using AWS services, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/architecting-offline-first-generative-ai-applications-for-edge-deployments-using-aws-services.pdf">Architecting offline-first generative AI applications for edge deployments using AWS services</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/architecting-offline-first-generative-ai-applications-for-edge-deployments-using-aws-services.pdf">Architecting offline-first generative AI applications for edge deployments using AWS services</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/assembling-the-complete-ai-stack-optimizing-your-ai-hardware-on-aws.pdf"><img src="certificates/aws/assembling-the-complete-ai-stack-optimizing-your-ai-hardware-on-aws.png" width="112" height="87" alt="Assembling the Complete AI Stack - Optimizing Your AI Hardware on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/assembling-the-complete-ai-stack-optimizing-your-ai-hardware-on-aws.pdf">Assembling the Complete AI Stack - Optimizing Your AI Hardware on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/assembling-the-complete-ai-stack-optimizing-your-ai-hardware-on-aws.pdf">Assembling the Complete AI Stack - Optimizing Your AI Hardware on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/audio-tokenization-layer-behind-speech-ai-deploy-and-compare-neural-codecs-on-amazon-sagemaker-ai.pdf"><img src="certificates/aws/audio-tokenization-layer-behind-speech-ai-deploy-and-compare-neural-codecs-on-amazon-sagemaker-ai.png" width="112" height="87" alt="Audio tokenization layer behind Speech AI: Deploy and compare neural codecs on Amazon SageMaker AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/audio-tokenization-layer-behind-speech-ai-deploy-and-compare-neural-codecs-on-amazon-sagemaker-ai.pdf">Audio tokenization layer behind Speech AI: Deploy and compare neural codecs on Amazon SageMaker AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/audio-tokenization-layer-behind-speech-ai-deploy-and-compare-neural-codecs-on-amazon-sagemaker-ai.pdf">Audio tokenization layer behind Speech AI: Deploy and compare neural codecs on Amazon SageMaker AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/automate-generative-ai-workflows-using-amazon-bedrock-flows.pdf"><img src="certificates/aws/automate-generative-ai-workflows-using-amazon-bedrock-flows.png" width="112" height="87" alt="Automate Generative AI workflows using Amazon Bedrock Flows, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/automate-generative-ai-workflows-using-amazon-bedrock-flows.pdf">Automate Generative AI workflows using Amazon Bedrock Flows</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/automate-generative-ai-workflows-using-amazon-bedrock-flows.pdf">Automate Generative AI workflows using Amazon Bedrock Flows</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-cloud-practitioner-essentials.pdf"><img src="certificates/aws/aws-cloud-practitioner-essentials.png" width="112" height="87" alt="AWS Cloud Practitioner Essentials, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/aws-cloud-practitioner-essentials.pdf">AWS Cloud Practitioner Essentials</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/aws-cloud-practitioner-essentials.pdf">AWS Cloud Practitioner Essentials</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-for-games-learning-plan-ai-and-machine-learning-includes-labs.pdf"><img src="certificates/aws/aws-for-games-learning-plan-ai-and-machine-learning-includes-labs.png" width="112" height="87" alt="AWS for Games Learning Plan: AI and Machine Learning (includes labs), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-for-games-learning-plan-ai-and-machine-learning-includes-labs.pdf">AWS for Games Learning Plan: AI and Machine Learning (includes labs)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-for-sap-generative-ai-fundamentals.pdf"><img src="certificates/aws/aws-for-sap-generative-ai-fundamentals.png" width="112" height="87" alt="AWS for SAP - Generative AI Fundamentals, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/aws-for-sap-generative-ai-fundamentals.pdf">AWS for SAP - Generative AI Fundamentals</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/aws-for-sap-generative-ai-fundamentals.pdf">AWS for SAP - Generative AI Fundamentals</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-foundations-how-amazon-sagemaker-can-help.pdf"><img src="certificates/aws/aws-foundations-how-amazon-sagemaker-can-help.png" width="112" height="87" alt="AWS Foundations: How Amazon SageMaker Can Help, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/aws-foundations-how-amazon-sagemaker-can-help.pdf">AWS Foundations: How Amazon SageMaker Can Help</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/aws-foundations-how-amazon-sagemaker-can-help.pdf">AWS Foundations: How Amazon SageMaker Can Help</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-foundations-machine-learning-basics.pdf"><img src="certificates/aws/aws-foundations-machine-learning-basics.png" width="112" height="87" alt="AWS Foundations: Machine Learning Basics, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/aws-foundations-machine-learning-basics.pdf">AWS Foundations: Machine Learning Basics</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/aws-foundations-machine-learning-basics.pdf">AWS Foundations: Machine Learning Basics</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-glue-getting-started.pdf"><img src="certificates/aws/aws-glue-getting-started.png" width="112" height="87" alt="AWS Glue Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/aws-glue-getting-started.pdf">AWS Glue Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/aws-glue-getting-started.pdf">AWS Glue Getting Started</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-certification.pdf"><img src="certificates/aws/aws-power-hour-generative-ai-for-developers-certification.png" width="112" height="87" alt="AWS Power Hour: Generative AI For Developers Certification, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-certification.pdf">AWS Power Hour: Generative AI For Developers Certification</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e1-exam-overview-and-fm-integrations.pdf"><img src="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e1-exam-overview-and-fm-integrations.png" width="112" height="87" alt="AWS Power Hour: Generative AI For Developers | S1 E1 | Exam Overview and FM Integrations, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e1-exam-overview-and-fm-integrations.pdf">AWS Power Hour: Generative AI For Developers | S1 E1 | Exam Overview and FM Integrations</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e2-implementation-and-integration.pdf"><img src="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e2-implementation-and-integration.png" width="112" height="87" alt="AWS Power Hour: Generative AI For Developers | S1 E2 | Implementation and Integration, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e2-implementation-and-integration.pdf">AWS Power Hour: Generative AI For Developers | S1 E2 | Implementation and Integration</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e2-implementation-and-integration.pdf">AWS Power Hour: Generative AI For Developers | S1 E2 | Implementation and Integration</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e3-ai-safety-security-and-governance.pdf"><img src="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e3-ai-safety-security-and-governance.png" width="112" height="87" alt="AWS Power Hour: Generative AI For Developers | S1 E3 | AI Safety, Security, and Governance, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e3-ai-safety-security-and-governance.pdf">AWS Power Hour: Generative AI For Developers | S1 E3 | AI Safety, Security, and Governance</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e4-operations-and-troubleshooting.pdf"><img src="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e4-operations-and-troubleshooting.png" width="112" height="87" alt="AWS Power Hour: Generative AI For Developers | S1 E4 | Operations and Troubleshooting, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e4-operations-and-troubleshooting.pdf">AWS Power Hour: Generative AI For Developers | S1 E4 | Operations and Troubleshooting</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-security-securing-generative-ai-on-aws.pdf"><img src="certificates/aws/aws-security-securing-generative-ai-on-aws.png" width="112" height="87" alt="AWS Security: Securing Generative AI on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/aws-security-securing-generative-ai-on-aws.pdf">AWS Security: Securing Generative AI on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/aws-security-securing-generative-ai-on-aws.pdf">AWS Security: Securing Generative AI on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/best-practices-for-multi-turn-reinforcement-learning-in-amazon-sagemaker-ai.pdf"><img src="certificates/aws/best-practices-for-multi-turn-reinforcement-learning-in-amazon-sagemaker-ai.png" width="112" height="87" alt="Best practices for multi-turn reinforcement learning in Amazon SageMaker AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/best-practices-for-multi-turn-reinforcement-learning-in-amazon-sagemaker-ai.pdf">Best practices for multi-turn reinforcement learning in Amazon SageMaker AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/best-practices-for-multi-turn-reinforcement-learning-in-amazon-sagemaker-ai.pdf">Best practices for multi-turn reinforcement learning in Amazon SageMaker AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/build-generative-ui-for-ai-agents-on-amazon-bedrock-agentcore-with-the-ag-ui-protocol.pdf"><img src="certificates/aws/build-generative-ui-for-ai-agents-on-amazon-bedrock-agentcore-with-the-ag-ui-protocol.png" width="112" height="87" alt="Build generative UI for AI agents on Amazon Bedrock AgentCore with the AG-UI protocol, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/build-generative-ui-for-ai-agents-on-amazon-bedrock-agentcore-with-the-ag-ui-protocol.pdf">Build generative UI for AI agents on Amazon Bedrock AgentCore with the AG-UI protocol</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+<td valign="middle"><b><a href="certificates/aws/build-generative-ui-for-ai-agents-on-amazon-bedrock-agentcore-with-the-ag-ui-protocol.pdf">Build generative UI for AI agents on Amazon Bedrock AgentCore with the AG-UI protocol</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/building-generative-ai-applications-using-amazon-bedrock.pdf"><img src="certificates/aws/building-generative-ai-applications-using-amazon-bedrock.png" width="112" height="87" alt="Building Generative AI Applications Using Amazon Bedrock, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/building-generative-ai-applications-using-amazon-bedrock.pdf">Building Generative AI Applications Using Amazon Bedrock</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/building-language-models-on-aws.pdf"><img src="certificates/aws/building-language-models-on-aws.png" width="112" height="87" alt="Building Language Models on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/building-language-models-on-aws.pdf">Building Language Models on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.pdf"><img src="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.png" width="112" height="87" alt="Building Machine Learning Workflows with the Amazon SageMaker AI Python SDK v3, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.pdf">Building Machine Learning Workflows with the Amazon SageMaker AI Python SDK v3</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.pdf"><img src="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.png" width="112" height="87" alt="Building Safe Generative AI Applications with Amazon Bedrock Guardrails, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.pdf">Building Safe Generative AI Applications with Amazon Bedrock Guardrails</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/chro-s-guide-to-leading-generative-ai-transformation.pdf"><img src="certificates/aws/chro-s-guide-to-leading-generative-ai-transformation.png" width="112" height="87" alt="CHRO&#x27;s Guide to Leading Generative AI Transformation, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/chro-s-guide-to-leading-generative-ai-transformation.pdf">CHRO&#x27;s Guide to Leading Generative AI Transformation</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/cloud-for-chros.pdf"><img src="certificates/aws/cloud-for-chros.png" width="112" height="87" alt="Cloud for CHROs, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/cloud-for-chros.pdf">Cloud for CHROs</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.pdf"><img src="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.png" width="112" height="87" alt="Connecting Systems and Machines to AWS for Industrial Manufacturing, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.pdf">Connecting Systems and Machines to AWS for Industrial Manufacturing</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/containers-learning-series-for-amazon-ecs-overview.pdf"><img src="certificates/aws/containers-learning-series-for-amazon-ecs-overview.png" width="112" height="87" alt="Containers Learning Series for Amazon ECS Overview, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/containers-learning-series-for-amazon-ecs-overview.pdf">Containers Learning Series for Amazon ECS Overview</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.pdf"><img src="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.png" width="112" height="87" alt="Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.pdf">Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/designing-ai-strategies-for-sap-on-aws.pdf"><img src="certificates/aws/designing-ai-strategies-for-sap-on-aws.png" width="112" height="87" alt="Designing AI Strategies for SAP on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/designing-ai-strategies-for-sap-on-aws.pdf">Designing AI Strategies for SAP on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/developing-machine-learning-solutions.pdf"><img src="certificates/aws/developing-machine-learning-solutions.png" width="112" height="87" alt="Developing Machine Learning Solutions, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/developing-machine-learning-solutions.pdf">Developing Machine Learning Solutions</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/digital-sovereignty-on-aws.pdf"><img src="certificates/aws/digital-sovereignty-on-aws.png" width="112" height="87" alt="Digital Sovereignty on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/digital-sovereignty-on-aws.pdf">Digital Sovereignty on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/diving-deep-on-physical-ai.pdf"><img src="certificates/aws/diving-deep-on-physical-ai.png" width="112" height="87" alt="Diving Deep On Physical AI, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/diving-deep-on-physical-ai.pdf">Diving Deep On Physical AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/domain-1-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-1-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 1 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/domain-1-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 1 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/domain-2-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-2-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 2 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/domain-2-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 2 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/domain-3-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-3-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 3 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/domain-3-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 3 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/domain-4-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-4-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 4 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/domain-4-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 4 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/episode-1-scaling-synthetic-data-with-nvidia-cosmos-on-aws.pdf"><img src="certificates/aws/episode-1-scaling-synthetic-data-with-nvidia-cosmos-on-aws.png" width="112" height="87" alt="Episode 1: Scaling Synthetic Data with NVIDIA Cosmos on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/episode-1-scaling-synthetic-data-with-nvidia-cosmos-on-aws.pdf">Episode 1: Scaling Synthetic Data with NVIDIA Cosmos on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/episode-2-fine-tuning-nvidia-gr00t-on-aws.pdf"><img src="certificates/aws/episode-2-fine-tuning-nvidia-gr00t-on-aws.png" width="112" height="87" alt="Episode 2: Fine-tuning NVIDIA GR00T on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/episode-2-fine-tuning-nvidia-gr00t-on-aws.pdf">Episode 2: Fine-tuning NVIDIA GR00T on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/episode-3-nvidia-isaac-sim-on-aws.pdf"><img src="certificates/aws/episode-3-nvidia-isaac-sim-on-aws.png" width="112" height="87" alt="Episode 3: NVIDIA Isaac Sim on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/episode-3-nvidia-isaac-sim-on-aws.pdf">Episode 3: NVIDIA Isaac Sim on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/episode-4-automate-with-nvidia-nemo-agent-toolkit-and-bedrock-agentcore.pdf"><img src="certificates/aws/episode-4-automate-with-nvidia-nemo-agent-toolkit-and-bedrock-agentcore.png" width="112" height="87" alt="Episode 4: Automate with NVIDIA NeMo Agent Toolkit and Bedrock AgentCore, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/episode-4-automate-with-nvidia-nemo-agent-toolkit-and-bedrock-agentcore.pdf">Episode 4: Automate with NVIDIA NeMo Agent Toolkit and Bedrock AgentCore</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/episode-5-real-world-breakthroughs-in-physical-ai.pdf"><img src="certificates/aws/episode-5-real-world-breakthroughs-in-physical-ai.png" width="112" height="87" alt="Episode 5: Real-World Breakthroughs in Physical AI, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/episode-5-real-world-breakthroughs-in-physical-ai.pdf">Episode 5: Real-World Breakthroughs in Physical AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/essentials-of-prompt-engineering.pdf"><img src="certificates/aws/essentials-of-prompt-engineering.png" width="112" height="87" alt="Essentials of Prompt Engineering, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/essentials-of-prompt-engineering.pdf">Essentials of Prompt Engineering</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/evaluating-generative-ai-models-with-amazon-nova-llm-as-a-judge-on-amazon-sagemaker-ai.pdf"><img src="certificates/aws/evaluating-generative-ai-models-with-amazon-nova-llm-as-a-judge-on-amazon-sagemaker-ai.png" width="112" height="87" alt="Evaluating generative AI models with Amazon Nova LLM-as-a-Judge on Amazon SageMaker AI, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/evaluating-generative-ai-models-with-amazon-nova-llm-as-a-judge-on-amazon-sagemaker-ai.pdf">Evaluating generative AI models with Amazon Nova LLM-as-a-Judge on Amazon SageMaker AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/exam-prep-overview-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf"><img src="certificates/aws/exam-prep-overview-aws-certified-generative-ai-developer-professional-aip-c01-english.png" width="112" height="87" alt="Exam Prep Overview: AWS Certified Generative AI Developer - Professional (AIP-C01 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/exam-prep-overview-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf">Exam Prep Overview: AWS Certified Generative AI Developer - Professional (AIP-C01 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/exam-prep-overview-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/exam-prep-overview-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Exam Prep Overview: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/exam-prep-overview-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Exam Prep Overview: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/exam-prep-summary-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf"><img src="certificates/aws/exam-prep-summary-aws-certified-generative-ai-developer-professional-aip-c01-english.png" width="112" height="87" alt="Exam Prep Summary: AWS Certified Generative AI Developer - Professional (AIP-C01 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/exam-prep-summary-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf">Exam Prep Summary: AWS Certified Generative AI Developer - Professional (AIP-C01 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/exam-prep-summary-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/exam-prep-summary-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Exam Prep Summary: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/exam-prep-summary-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Exam Prep Summary: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/financial-services-learning-plan-artificial-intelligence-and-machine-learning.pdf"><img src="certificates/aws/financial-services-learning-plan-artificial-intelligence-and-machine-learning.png" width="112" height="87" alt="Financial Services Learning Plan: Artificial Intelligence and Machine Learning, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/financial-services-learning-plan-artificial-intelligence-and-machine-learning.pdf">Financial Services Learning Plan: Artificial Intelligence and Machine Learning</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/fundamentals-of-machine-learning-and-artificial-intelligence.pdf"><img src="certificates/aws/fundamentals-of-machine-learning-and-artificial-intelligence.png" width="112" height="87" alt="Fundamentals of Machine Learning and Artificial Intelligence, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/fundamentals-of-machine-learning-and-artificial-intelligence.pdf">Fundamentals of Machine Learning and Artificial Intelligence</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/generative-ai-application-builder-on-aws.pdf"><img src="certificates/aws/generative-ai-application-builder-on-aws.png" width="112" height="87" alt="Generative AI Application Builder on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/generative-ai-application-builder-on-aws.pdf">Generative AI Application Builder on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/generative-ai-inference-on-aws-hybrid-and-edge-services.pdf"><img src="certificates/aws/generative-ai-inference-on-aws-hybrid-and-edge-services.png" width="112" height="87" alt="Generative AI Inference on AWS Hybrid and Edge Services, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/generative-ai-inference-on-aws-hybrid-and-edge-services.pdf">Generative AI Inference on AWS Hybrid and Edge Services</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/generative-ai-learning-plan-for-decision-makers.pdf"><img src="certificates/aws/generative-ai-learning-plan-for-decision-makers.png" width="112" height="87" alt="Generative AI Learning Plan for Decision Makers, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/generative-ai-learning-plan-for-decision-makers.pdf">Generative AI Learning Plan for Decision Makers</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/generative-ai-learning-plan-for-eu-governments.pdf"><img src="certificates/aws/generative-ai-learning-plan-for-eu-governments.png" width="112" height="87" alt="Generative AI Learning Plan for EU Governments, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/generative-ai-learning-plan-for-eu-governments.pdf">Generative AI Learning Plan for EU Governments</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/generative-ai-workloads-on-aws-ai-chips-trainium-and-inferentia.pdf"><img src="certificates/aws/generative-ai-workloads-on-aws-ai-chips-trainium-and-inferentia.png" width="112" height="87" alt="Generative AI Workloads on AWS AI Chips - Trainium and Inferentia, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/generative-ai-workloads-on-aws-ai-chips-trainium-and-inferentia.pdf">Generative AI Workloads on AWS AI Chips - Trainium and Inferentia</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-amazon-augmented-ai.pdf"><img src="certificates/aws/getting-started-with-amazon-augmented-ai.png" width="112" height="87" alt="Getting Started with Amazon Augmented AI, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/getting-started-with-amazon-augmented-ai.pdf">Getting Started with Amazon Augmented AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-amazon-personalize.pdf"><img src="certificates/aws/getting-started-with-amazon-personalize.png" width="112" height="87" alt="Getting Started with Amazon Personalize, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/getting-started-with-amazon-personalize.pdf">Getting Started with Amazon Personalize</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-aws-for-games-part-i.pdf"><img src="certificates/aws/getting-started-with-aws-for-games-part-i.png" width="112" height="87" alt="Getting Started with AWS for Games – Part I, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/getting-started-with-aws-for-games-part-i.pdf">Getting Started with AWS for Games – Part I</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-aws-for-games-part-ii.pdf"><img src="certificates/aws/getting-started-with-aws-for-games-part-ii.png" width="112" height="87" alt="Getting Started with AWS for Games – Part II, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/getting-started-with-aws-for-games-part-ii.pdf">Getting Started with AWS for Games – Part II</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introducing-aws-physical-ai-toolchain.pdf"><img src="certificates/aws/introducing-aws-physical-ai-toolchain.png" width="112" height="87" alt="Introducing AWS Physical AI Toolchain, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introducing-aws-physical-ai-toolchain.pdf">Introducing AWS Physical AI Toolchain</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-agentic-ai-on-aws.pdf"><img src="certificates/aws/introduction-to-agentic-ai-on-aws.png" width="112" height="87" alt="Introduction to Agentic AI on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-agentic-ai-on-aws.pdf">Introduction to Agentic AI on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-ai-traffic-monetization.pdf"><img src="certificates/aws/introduction-to-ai-traffic-monetization.png" width="112" height="87" alt="Introduction to AI Traffic Monetization, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-ai-traffic-monetization.pdf">Introduction to AI Traffic Monetization</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-amazon-athena.pdf"><img src="certificates/aws/introduction-to-amazon-athena.png" width="112" height="87" alt="Introduction to Amazon Athena, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-amazon-athena.pdf">Introduction to Amazon Athena</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-amazon-bedrock-foundation-models-and-ai-applications.pdf"><img src="certificates/aws/introduction-to-amazon-bedrock-foundation-models-and-ai-applications.png" width="112" height="87" alt="Introduction to Amazon Bedrock: Foundation Models and AI Applications, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-amazon-bedrock-foundation-models-and-ai-applications.pdf">Introduction to Amazon Bedrock: Foundation Models and AI Applications</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-aws-ai-factories.pdf"><img src="certificates/aws/introduction-to-aws-ai-factories.png" width="112" height="87" alt="Introduction to AWS AI Factories, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-aws-ai-factories.pdf">Introduction to AWS AI Factories</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-aws-inferentia-and-amazon-ec2-inf1-instances.pdf"><img src="certificates/aws/introduction-to-aws-inferentia-and-amazon-ec2-inf1-instances.png" width="112" height="87" alt="Introduction to AWS Inferentia and Amazon EC2 Inf1 Instances, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-aws-inferentia-and-amazon-ec2-inf1-instances.pdf">Introduction to AWS Inferentia and Amazon EC2 Inf1 Instances</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-custom-agents-in-amazon-quick.pdf"><img src="certificates/aws/introduction-to-custom-agents-in-amazon-quick.png" width="112" height="87" alt="Introduction to Custom Agents in Amazon Quick, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-custom-agents-in-amazon-quick.pdf">Introduction to Custom Agents in Amazon Quick</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-machine-learning-art-of-the-possible.pdf"><img src="certificates/aws/introduction-to-machine-learning-art-of-the-possible.png" width="112" height="87" alt="Introduction to Machine Learning: Art of the Possible, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-machine-learning-art-of-the-possible.pdf">Introduction to Machine Learning: Art of the Possible</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-the-aws-ai-league.pdf"><img src="certificates/aws/introduction-to-the-aws-ai-league.png" width="112" height="87" alt="Introduction to the AWS AI League, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-the-aws-ai-league.pdf">Introduction to the AWS AI League</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/machine-learning-essentials-for-business-and-technical-decision-makers.pdf"><img src="certificates/aws/machine-learning-essentials-for-business-and-technical-decision-makers.png" width="112" height="87" alt="Machine Learning Essentials for Business and Technical Decision Makers, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/machine-learning-essentials-for-business-and-technical-decision-makers.pdf">Machine Learning Essentials for Business and Technical Decision Makers</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/machine-learning-exam-basics.pdf"><img src="certificates/aws/machine-learning-exam-basics.png" width="112" height="87" alt="Machine Learning Exam Basics, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/machine-learning-exam-basics.pdf">Machine Learning Exam Basics</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/machine-learning-learning-plan.pdf"><img src="certificates/aws/machine-learning-learning-plan.png" width="112" height="87" alt="Machine Learning Learning Plan, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/machine-learning-learning-plan.pdf">Machine Learning Learning Plan</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/machine-learning-terminology-and-process.pdf"><img src="certificates/aws/machine-learning-terminology-and-process.png" width="112" height="87" alt="Machine Learning Terminology and Process, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/machine-learning-terminology-and-process.pdf">Machine Learning Terminology and Process</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/manufacturing-learning-plan-data-and-machine-learning.pdf"><img src="certificates/aws/manufacturing-learning-plan-data-and-machine-learning.png" width="112" height="87" alt="Manufacturing Learning Plan: Data and Machine Learning, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/manufacturing-learning-plan-data-and-machine-learning.pdf">Manufacturing Learning Plan: Data and Machine Learning</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/monitoring-and-troubleshooting-generative-ai-applications-on-aws.pdf"><img src="certificates/aws/monitoring-and-troubleshooting-generative-ai-applications-on-aws.png" width="112" height="87" alt="Monitoring and Troubleshooting Generative AI Applications on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/monitoring-and-troubleshooting-generative-ai-applications-on-aws.pdf">Monitoring and Troubleshooting Generative AI Applications on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai.pdf"><img src="certificates/aws/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai.png" width="112" height="87" alt="Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai.pdf">Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/no-code-machine-learning-and-generative-ai-on-aws.pdf"><img src="certificates/aws/no-code-machine-learning-and-generative-ai-on-aws.png" width="112" height="87" alt="No-code Machine Learning and Generative AI on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/no-code-machine-learning-and-generative-ai-on-aws.pdf">No-code Machine Learning and Generative AI on AWS</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/planning-a-machine-learning-project.pdf"><img src="certificates/aws/planning-a-machine-learning-project.png" width="112" height="87" alt="Planning a Machine Learning Project, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/planning-a-machine-learning-project.pdf">Planning a Machine Learning Project</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/public-sector-ai-ml-learning-plan.pdf"><img src="certificates/aws/public-sector-ai-ml-learning-plan.png" width="112" height="87" alt="Public Sector AI/ML Learning Plan, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/public-sector-ai-ml-learning-plan.pdf">Public Sector AI/ML Learning Plan</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/security-compliance-and-governance-for-ai-solutions.pdf"><img src="certificates/aws/security-compliance-and-governance-for-ai-solutions.png" width="112" height="87" alt="Security, Compliance, and Governance for AI Solutions, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/security-compliance-and-governance-for-ai-solutions.pdf">Security, Compliance, and Governance for AI Solutions</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/streamline-deep-learning-environments-with-amazon-q-developer-and-mcp.pdf"><img src="certificates/aws/streamline-deep-learning-environments-with-amazon-q-developer-and-mcp.png" width="112" height="87" alt="Streamline deep learning environments with Amazon Q Developer and MCP, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/streamline-deep-learning-environments-with-amazon-q-developer-and-mcp.pdf">Streamline deep learning environments with Amazon Q Developer and MCP</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/streamline-github-workflows-with-generative-ai-using-amazon-bedrock-and-mcp.pdf"><img src="certificates/aws/streamline-github-workflows-with-generative-ai-using-amazon-bedrock-and-mcp.png" width="112" height="87" alt="Streamline GitHub workflows with generative AI using Amazon Bedrock and MCP, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/streamline-github-workflows-with-generative-ai-using-amazon-bedrock-and-mcp.pdf">Streamline GitHub workflows with generative AI using Amazon Bedrock and MCP</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/sustainability-strategies-with-generative-ai.pdf"><img src="certificates/aws/sustainability-strategies-with-generative-ai.png" width="112" height="87" alt="Sustainability Strategies with Generative AI, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/sustainability-strategies-with-generative-ai.pdf">Sustainability Strategies with Generative AI</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/the-role-of-vector-databases-in-generative-ai-applications.pdf"><img src="certificates/aws/the-role-of-vector-databases-in-generative-ai-applications.png" width="112" height="87" alt="The Role of Vector Databases in Generative AI Applications, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/the-role-of-vector-databases-in-generative-ai-applications.pdf">The Role of Vector Databases in Generative AI Applications</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.pdf"><img src="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.png" width="112" height="87" alt="Unlocking Telecom Innovation with AWS: NFVI, CNFI, and Generative AI Use Cases, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.pdf">Unlocking Telecom Innovation with AWS: NFVI, CNFI, and Generative AI Use Cases</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.pdf"><img src="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.png" width="112" height="87" alt="Welcome to Generative AI for Australian Government Leaders, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.pdf">Welcome to Generative AI for Australian Government Leaders</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/wrap-up-for-the-generative-ai-learning-plan-for-australian-government-aps-professionals-non-technical.pdf"><img src="certificates/aws/wrap-up-for-the-generative-ai-learning-plan-for-australian-government-aps-professionals-non-technical.png" width="112" height="87" alt="Wrap up for the Generative AI Learning Plan for Australian Government – APS Professionals (non technical), AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/wrap-up-for-the-generative-ai-learning-plan-for-australian-government-aps-professionals-non-technical.pdf">Wrap up for the Generative AI Learning Plan for Australian Government – APS Professionals (non technical)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/wrap-up-of-generative-ai-for-australian-government-leaders.pdf"><img src="certificates/aws/wrap-up-of-generative-ai-for-australian-government-leaders.png" width="112" height="87" alt="Wrap up of Generative AI for Australian Government Leaders, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/wrap-up-of-generative-ai-for-australian-government-leaders.pdf">Wrap up of Generative AI for Australian Government Leaders</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/building-a-generative-ai-ready-organization.pdf"><img src="certificates/aws/building-a-generative-ai-ready-organization.png" width="112" height="87" alt="Building a Generative AI-Ready Organization, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/building-a-generative-ai-ready-organization.pdf">Building a Generative AI-Ready Organization</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="middle" width="128"><a href="certificates/aws/building-generative-ai-applications-using-amazon-bedrock.pdf"><img src="certificates/aws/building-generative-ai-applications-using-amazon-bedrock.png" width="112" height="87" alt="Building Generative AI Applications Using Amazon Bedrock, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/building-generative-ai-applications-using-amazon-bedrock.pdf">Building Generative AI Applications Using Amazon Bedrock</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/building-language-models-on-aws.pdf"><img src="certificates/aws/building-language-models-on-aws.png" width="112" height="87" alt="Building Language Models on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/building-language-models-on-aws.pdf">Building Language Models on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.pdf"><img src="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.png" width="112" height="87" alt="Building Machine Learning Workflows with the Amazon SageMaker AI Python SDK v3, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.pdf">Building Machine Learning Workflows with the Amazon SageMaker AI Python SDK v3</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.pdf"><img src="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.png" width="112" height="87" alt="Building Safe Generative AI Applications with Amazon Bedrock Guardrails, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.pdf">Building Safe Generative AI Applications with Amazon Bedrock Guardrails</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.pdf"><img src="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.png" width="112" height="87" alt="Connecting Systems and Machines to AWS for Industrial Manufacturing, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.pdf">Connecting Systems and Machines to AWS for Industrial Manufacturing</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/containers-learning-series-for-amazon-ecs-overview.pdf"><img src="certificates/aws/containers-learning-series-for-amazon-ecs-overview.png" width="112" height="87" alt="Containers Learning Series for Amazon ECS Overview, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/containers-learning-series-for-amazon-ecs-overview.pdf">Containers Learning Series for Amazon ECS Overview</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.pdf"><img src="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.png" width="112" height="87" alt="Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.pdf">Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/designing-ai-strategies-for-sap-on-aws.pdf"><img src="certificates/aws/designing-ai-strategies-for-sap-on-aws.png" width="112" height="87" alt="Designing AI Strategies for SAP on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/designing-ai-strategies-for-sap-on-aws.pdf">Designing AI Strategies for SAP on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/developing-machine-learning-solutions.pdf"><img src="certificates/aws/developing-machine-learning-solutions.png" width="112" height="87" alt="Developing Machine Learning Solutions, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/developing-machine-learning-solutions.pdf">Developing Machine Learning Solutions</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/digital-sovereignty-on-aws.pdf"><img src="certificates/aws/digital-sovereignty-on-aws.png" width="112" height="87" alt="Digital Sovereignty on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/digital-sovereignty-on-aws.pdf">Digital Sovereignty on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/domain-1-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-1-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 1 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/domain-1-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 1 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/domain-2-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-2-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 2 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/domain-2-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 2 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/domain-3-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-3-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 3 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/domain-3-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 3 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/domain-4-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/domain-4-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Domain 4 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/domain-4-review-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Domain 4 Review: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/essentials-of-prompt-engineering.pdf"><img src="certificates/aws/essentials-of-prompt-engineering.png" width="112" height="87" alt="Essentials of Prompt Engineering, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/essentials-of-prompt-engineering.pdf">Essentials of Prompt Engineering</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/evaluating-generative-ai-models-with-amazon-nova-llm-as-a-judge-on-amazon-sagemaker-ai.pdf"><img src="certificates/aws/evaluating-generative-ai-models-with-amazon-nova-llm-as-a-judge-on-amazon-sagemaker-ai.png" width="112" height="87" alt="Evaluating generative AI models with Amazon Nova LLM-as-a-Judge on Amazon SageMaker AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/evaluating-generative-ai-models-with-amazon-nova-llm-as-a-judge-on-amazon-sagemaker-ai.pdf">Evaluating generative AI models with Amazon Nova LLM-as-a-Judge on Amazon SageMaker AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/exam-prep-overview-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf"><img src="certificates/aws/exam-prep-overview-aws-certified-generative-ai-developer-professional-aip-c01-english.png" width="112" height="87" alt="Exam Prep Overview: AWS Certified Generative AI Developer - Professional (AIP-C01 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/exam-prep-overview-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf">Exam Prep Overview: AWS Certified Generative AI Developer - Professional (AIP-C01 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/exam-prep-overview-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/exam-prep-overview-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Exam Prep Overview: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/exam-prep-overview-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Exam Prep Overview: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/exam-prep-summary-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf"><img src="certificates/aws/exam-prep-summary-aws-certified-generative-ai-developer-professional-aip-c01-english.png" width="112" height="87" alt="Exam Prep Summary: AWS Certified Generative AI Developer - Professional (AIP-C01 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/exam-prep-summary-aws-certified-generative-ai-developer-professional-aip-c01-english.pdf">Exam Prep Summary: AWS Certified Generative AI Developer - Professional (AIP-C01 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/exam-prep-summary-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf"><img src="certificates/aws/exam-prep-summary-aws-certified-machine-learning-engineer-associate-mla-c02-english.png" width="112" height="87" alt="Exam Prep Summary: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/exam-prep-summary-aws-certified-machine-learning-engineer-associate-mla-c02-english.pdf">Exam Prep Summary: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/financial-services-learning-plan-artificial-intelligence-and-machine-learning.pdf"><img src="certificates/aws/financial-services-learning-plan-artificial-intelligence-and-machine-learning.png" width="112" height="87" alt="Financial Services Learning Plan: Artificial Intelligence and Machine Learning, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/financial-services-learning-plan-artificial-intelligence-and-machine-learning.pdf">Financial Services Learning Plan: Artificial Intelligence and Machine Learning</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
 <td valign="middle" width="128"><a href="certificates/aws/foundations-of-prompt-engineering.pdf"><img src="certificates/aws/foundations-of-prompt-engineering.png" width="112" height="87" alt="Foundations of Prompt Engineering, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/foundations-of-prompt-engineering.pdf">Foundations of Prompt Engineering</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/fundamentals-of-machine-learning-and-artificial-intelligence.pdf"><img src="certificates/aws/fundamentals-of-machine-learning-and-artificial-intelligence.png" width="112" height="87" alt="Fundamentals of Machine Learning and Artificial Intelligence, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/fundamentals-of-machine-learning-and-artificial-intelligence.pdf">Fundamentals of Machine Learning and Artificial Intelligence</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/generative-ai-application-builder-on-aws.pdf"><img src="certificates/aws/generative-ai-application-builder-on-aws.png" width="112" height="87" alt="Generative AI Application Builder on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/generative-ai-application-builder-on-aws.pdf">Generative AI Application Builder on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/generative-ai-for-executives.pdf"><img src="certificates/aws/generative-ai-for-executives.png" width="112" height="87" alt="Generative AI for Executives, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/generative-ai-for-executives.pdf">Generative AI for Executives</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="middle" width="128"><a href="certificates/aws/generative-ai-inference-on-aws-hybrid-and-edge-services.pdf"><img src="certificates/aws/generative-ai-inference-on-aws-hybrid-and-edge-services.png" width="112" height="87" alt="Generative AI Inference on AWS Hybrid and Edge Services, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/generative-ai-inference-on-aws-hybrid-and-edge-services.pdf">Generative AI Inference on AWS Hybrid and Edge Services</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/generative-ai-learning-plan-for-decision-makers.pdf"><img src="certificates/aws/generative-ai-learning-plan-for-decision-makers.png" width="112" height="87" alt="Generative AI Learning Plan for Decision Makers, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/generative-ai-learning-plan-for-decision-makers.pdf">Generative AI Learning Plan for Decision Makers</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/generative-ai-workloads-on-aws-ai-chips-trainium-and-inferentia.pdf"><img src="certificates/aws/generative-ai-workloads-on-aws-ai-chips-trainium-and-inferentia.png" width="112" height="87" alt="Generative AI Workloads on AWS AI Chips - Trainium and Inferentia, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/generative-ai-workloads-on-aws-ai-chips-trainium-and-inferentia.pdf">Generative AI Workloads on AWS AI Chips - Trainium and Inferentia</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-amazon-augmented-ai.pdf"><img src="certificates/aws/getting-started-with-amazon-augmented-ai.png" width="112" height="87" alt="Getting Started with Amazon Augmented AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/getting-started-with-amazon-augmented-ai.pdf">Getting Started with Amazon Augmented AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-amazon-personalize.pdf"><img src="certificates/aws/getting-started-with-amazon-personalize.png" width="112" height="87" alt="Getting Started with Amazon Personalize, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/getting-started-with-amazon-personalize.pdf">Getting Started with Amazon Personalize</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-aws-for-games-part-i.pdf"><img src="certificates/aws/getting-started-with-aws-for-games-part-i.png" width="112" height="87" alt="Getting Started with AWS for Games – Part I, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/getting-started-with-aws-for-games-part-i.pdf">Getting Started with AWS for Games – Part I</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-aws-for-games-part-ii.pdf"><img src="certificates/aws/getting-started-with-aws-for-games-part-ii.png" width="112" height="87" alt="Getting Started with AWS for Games – Part II, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/getting-started-with-aws-for-games-part-ii.pdf">Getting Started with AWS for Games – Part II</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introducing-aws-physical-ai-toolchain.pdf"><img src="certificates/aws/introducing-aws-physical-ai-toolchain.png" width="112" height="87" alt="Introducing AWS Physical AI Toolchain, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introducing-aws-physical-ai-toolchain.pdf">Introducing AWS Physical AI Toolchain</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-agentic-ai-on-aws.pdf"><img src="certificates/aws/introduction-to-agentic-ai-on-aws.png" width="112" height="87" alt="Introduction to Agentic AI on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-agentic-ai-on-aws.pdf">Introduction to Agentic AI on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-ai-traffic-monetization.pdf"><img src="certificates/aws/introduction-to-ai-traffic-monetization.png" width="112" height="87" alt="Introduction to AI Traffic Monetization, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-ai-traffic-monetization.pdf">Introduction to AI Traffic Monetization</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-amazon-athena.pdf"><img src="certificates/aws/introduction-to-amazon-athena.png" width="112" height="87" alt="Introduction to Amazon Athena, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-amazon-athena.pdf">Introduction to Amazon Athena</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-amazon-bedrock-foundation-models-and-ai-applications.pdf"><img src="certificates/aws/introduction-to-amazon-bedrock-foundation-models-and-ai-applications.png" width="112" height="87" alt="Introduction to Amazon Bedrock: Foundation Models and AI Applications, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-amazon-bedrock-foundation-models-and-ai-applications.pdf">Introduction to Amazon Bedrock: Foundation Models and AI Applications</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
 <td valign="middle" width="128"><a href="certificates/aws/introduction-to-amazon-quick.pdf"><img src="certificates/aws/introduction-to-amazon-quick.png" width="112" height="87" alt="Introduction to Amazon Quick, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/introduction-to-amazon-quick.pdf">Introduction to Amazon Quick</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-aws-ai-factories.pdf"><img src="certificates/aws/introduction-to-aws-ai-factories.png" width="112" height="87" alt="Introduction to AWS AI Factories, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-aws-ai-factories.pdf">Introduction to AWS AI Factories</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-aws-inferentia-and-amazon-ec2-inf1-instances.pdf"><img src="certificates/aws/introduction-to-aws-inferentia-and-amazon-ec2-inf1-instances.png" width="112" height="87" alt="Introduction to AWS Inferentia and Amazon EC2 Inf1 Instances, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-aws-inferentia-and-amazon-ec2-inf1-instances.pdf">Introduction to AWS Inferentia and Amazon EC2 Inf1 Instances</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-custom-agents-in-amazon-quick.pdf"><img src="certificates/aws/introduction-to-custom-agents-in-amazon-quick.png" width="112" height="87" alt="Introduction to Custom Agents in Amazon Quick, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-custom-agents-in-amazon-quick.pdf">Introduction to Custom Agents in Amazon Quick</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/introduction-to-generative-ai-art-of-the-possible.pdf"><img src="certificates/aws/introduction-to-generative-ai-art-of-the-possible.png" width="112" height="87" alt="Introduction to Generative AI - Art of the Possible, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/introduction-to-generative-ai-art-of-the-possible.pdf">Introduction to Generative AI - Art of the Possible</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-machine-learning-art-of-the-possible.pdf"><img src="certificates/aws/introduction-to-machine-learning-art-of-the-possible.png" width="112" height="87" alt="Introduction to Machine Learning: Art of the Possible, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-machine-learning-art-of-the-possible.pdf">Introduction to Machine Learning: Art of the Possible</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/introduction-to-the-aws-ai-league.pdf"><img src="certificates/aws/introduction-to-the-aws-ai-league.png" width="112" height="87" alt="Introduction to the AWS AI League, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/introduction-to-the-aws-ai-league.pdf">Introduction to the AWS AI League</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/machine-learning-essentials-for-business-and-technical-decision-makers.pdf"><img src="certificates/aws/machine-learning-essentials-for-business-and-technical-decision-makers.png" width="112" height="87" alt="Machine Learning Essentials for Business and Technical Decision Makers, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/machine-learning-essentials-for-business-and-technical-decision-makers.pdf">Machine Learning Essentials for Business and Technical Decision Makers</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/machine-learning-exam-basics.pdf"><img src="certificates/aws/machine-learning-exam-basics.png" width="112" height="87" alt="Machine Learning Exam Basics, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/machine-learning-exam-basics.pdf">Machine Learning Exam Basics</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/machine-learning-learning-plan.pdf"><img src="certificates/aws/machine-learning-learning-plan.png" width="112" height="87" alt="Machine Learning Learning Plan, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/machine-learning-learning-plan.pdf">Machine Learning Learning Plan</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/machine-learning-terminology-and-process.pdf"><img src="certificates/aws/machine-learning-terminology-and-process.png" width="112" height="87" alt="Machine Learning Terminology and Process, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/machine-learning-terminology-and-process.pdf">Machine Learning Terminology and Process</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/monitoring-and-troubleshooting-generative-ai-applications-on-aws.pdf"><img src="certificates/aws/monitoring-and-troubleshooting-generative-ai-applications-on-aws.png" width="112" height="87" alt="Monitoring and Troubleshooting Generative AI Applications on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/monitoring-and-troubleshooting-generative-ai-applications-on-aws.pdf">Monitoring and Troubleshooting Generative AI Applications on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai.pdf"><img src="certificates/aws/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai.png" width="112" height="87" alt="Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai.pdf">Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/no-code-machine-learning-and-generative-ai-on-aws.pdf"><img src="certificates/aws/no-code-machine-learning-and-generative-ai-on-aws.png" width="112" height="87" alt="No-code Machine Learning and Generative AI on AWS, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/no-code-machine-learning-and-generative-ai-on-aws.pdf">No-code Machine Learning and Generative AI on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
 <td valign="middle" width="128"><a href="certificates/aws/planning-a-generative-ai-project.pdf"><img src="certificates/aws/planning-a-generative-ai-project.png" width="112" height="87" alt="Planning a Generative AI Project, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/planning-a-generative-ai-project.pdf">Planning a Generative AI Project</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/planning-a-machine-learning-project.pdf"><img src="certificates/aws/planning-a-machine-learning-project.png" width="112" height="87" alt="Planning a Machine Learning Project, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/planning-a-machine-learning-project.pdf">Planning a Machine Learning Project</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/security-compliance-and-governance-for-ai-solutions.pdf"><img src="certificates/aws/security-compliance-and-governance-for-ai-solutions.png" width="112" height="87" alt="Security, Compliance, and Governance for AI Solutions, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/security-compliance-and-governance-for-ai-solutions.pdf">Security, Compliance, and Governance for AI Solutions</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/streamline-deep-learning-environments-with-amazon-q-developer-and-mcp.pdf"><img src="certificates/aws/streamline-deep-learning-environments-with-amazon-q-developer-and-mcp.png" width="112" height="87" alt="Streamline deep learning environments with Amazon Q Developer and MCP, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/streamline-deep-learning-environments-with-amazon-q-developer-and-mcp.pdf">Streamline deep learning environments with Amazon Q Developer and MCP</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/streamline-github-workflows-with-generative-ai-using-amazon-bedrock-and-mcp.pdf"><img src="certificates/aws/streamline-github-workflows-with-generative-ai-using-amazon-bedrock-and-mcp.png" width="112" height="87" alt="Streamline GitHub workflows with generative AI using Amazon Bedrock and MCP, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/streamline-github-workflows-with-generative-ai-using-amazon-bedrock-and-mcp.pdf">Streamline GitHub workflows with generative AI using Amazon Bedrock and MCP</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/sustainability-strategies-with-generative-ai.pdf"><img src="certificates/aws/sustainability-strategies-with-generative-ai.png" width="112" height="87" alt="Sustainability Strategies with Generative AI, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/sustainability-strategies-with-generative-ai.pdf">Sustainability Strategies with Generative AI</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/the-role-of-vector-databases-in-generative-ai-applications.pdf"><img src="certificates/aws/the-role-of-vector-databases-in-generative-ai-applications.png" width="112" height="87" alt="The Role of Vector Databases in Generative AI Applications, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/the-role-of-vector-databases-in-generative-ai-applications.pdf">The Role of Vector Databases in Generative AI Applications</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.pdf"><img src="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.png" width="112" height="87" alt="Unlocking Telecom Innovation with AWS: NFVI, CNFI, and Generative AI Use Cases, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.pdf">Unlocking Telecom Innovation with AWS: NFVI, CNFI, and Generative AI Use Cases</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.pdf"><img src="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.png" width="112" height="87" alt="Welcome to Generative AI for Australian Government Leaders, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.pdf">Welcome to Generative AI for Australian Government Leaders</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/wrap-up-for-the-generative-ai-learning-plan-for-australian-government-aps-professionals-non-technical.pdf"><img src="certificates/aws/wrap-up-for-the-generative-ai-learning-plan-for-australian-government-aps-professionals-non-technical.png" width="112" height="87" alt="Wrap up for the Generative AI Learning Plan for Australian Government – APS Professionals (non technical), AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/wrap-up-for-the-generative-ai-learning-plan-for-australian-government-aps-professionals-non-technical.pdf">Wrap up for the Generative AI Learning Plan for Australian Government – APS Professionals (non technical)</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/aws/wrap-up-of-generative-ai-for-australian-government-leaders.pdf"><img src="certificates/aws/wrap-up-of-generative-ai-for-australian-government-leaders.png" width="112" height="87" alt="Wrap up of Generative AI for Australian Government Leaders, AWS Skill Builder certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/aws/wrap-up-of-generative-ai-for-australian-government-leaders.pdf">Wrap up of Generative AI for Australian Government Leaders</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 </table>
 
 ## Uipath
 
-<sub>2 certificates</sub>
+<sub>3 certificates</sub>
 
 <table width="100%">
 <tr>
@@ -642,6 +725,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf"><img src="certificates/uipath/mapping-the-work-with-uipath-cartographer.png" width="112" height="79" alt="Mapping the work with UiPath Cartographer, Uipath certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf">Mapping the work with UiPath Cartographer</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/uipath/uipath-platform-technical-updates-march-2026-for-customers.pdf"><img src="certificates/uipath/uipath-platform-technical-updates-march-2026-for-customers.png" width="112" height="79" alt="UiPath Platform March 2026 updates, Uipath certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/uipath/uipath-platform-technical-updates-march-2026-for-customers.pdf">UiPath Platform March 2026 updates</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 </table>
 
