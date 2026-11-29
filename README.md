@@ -9,14 +9,14 @@
 
 <p align="center">
   <img alt="36 verified credentials" src="https://img.shields.io/badge/verified%20credentials-36-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="75 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-75-6B7A99?style=for-the-badge&labelColor=14213D">
-  <img alt="111 certificates in total" src="https://img.shields.io/badge/total-111-14213D?style=for-the-badge&labelColor=14213D">
+  <img alt="85 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-85-6B7A99?style=for-the-badge&labelColor=14213D">
+  <img alt="121 certificates in total" src="https://img.shields.io/badge/total-121-14213D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
 
-<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(71) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1) · <a href="#uipath">Uipath</a>&nbsp;(1)</p>
+<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(80) · <a href="#uipath">Uipath</a>&nbsp;(2) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
 
 ## LangChain Academy
 
@@ -227,7 +227,7 @@
 
 ## AWS Skill Builder
 
-<sub>71 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
+<sub>80 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
 
 <table width="100%">
 <tr>
@@ -253,6 +253,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/ai-traffic-monetization-implementing-pay-per-access-for-ai-agents.pdf"><img src="certificates/aws/ai-traffic-monetization-implementing-pay-per-access-for-ai-agents.png" width="112" height="87" alt="AI Traffic Monetization - Implementing Pay-Per-Access For AI Agents, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/ai-traffic-monetization-implementing-pay-per-access-for-ai-agents.pdf">AI Traffic Monetization - Implementing Pay-Per-Access For AI Agents</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/amazon-bedrock-getting-started.pdf"><img src="certificates/aws/amazon-bedrock-getting-started.png" width="112" height="87" alt="Amazon Bedrock Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/amazon-bedrock-getting-started.pdf">Amazon Bedrock Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-connect-ai-customer-engagement.pdf"><img src="certificates/aws/amazon-connect-ai-customer-engagement.png" width="112" height="87" alt="Amazon Connect AI Customer Engagement, AWS Skill Builder certificate (PDF)"></a></td>
@@ -291,6 +295,10 @@
 <td valign="middle"><b><a href="certificates/aws/automate-generative-ai-workflows-using-amazon-bedrock-flows.pdf">Automate Generative AI workflows using Amazon Bedrock Flows</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-cloud-practitioner-essentials.pdf"><img src="certificates/aws/aws-cloud-practitioner-essentials.png" width="112" height="87" alt="AWS Cloud Practitioner Essentials, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-cloud-practitioner-essentials.pdf">AWS Cloud Practitioner Essentials</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-for-sap-generative-ai-fundamentals.pdf"><img src="certificates/aws/aws-for-sap-generative-ai-fundamentals.png" width="112" height="87" alt="AWS for SAP - Generative AI Fundamentals, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/aws-for-sap-generative-ai-fundamentals.pdf">AWS for SAP - Generative AI Fundamentals</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -301,6 +309,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-foundations-machine-learning-basics.pdf"><img src="certificates/aws/aws-foundations-machine-learning-basics.png" width="112" height="87" alt="AWS Foundations: Machine Learning Basics, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/aws-foundations-machine-learning-basics.pdf">AWS Foundations: Machine Learning Basics</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-glue-getting-started.pdf"><img src="certificates/aws/aws-glue-getting-started.png" width="112" height="87" alt="AWS Glue Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-glue-getting-started.pdf">AWS Glue Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-security-securing-generative-ai-on-aws.pdf"><img src="certificates/aws/aws-security-securing-generative-ai-on-aws.png" width="112" height="87" alt="AWS Security: Securing Generative AI on AWS, AWS Skill Builder certificate (PDF)"></a></td>
@@ -323,6 +335,10 @@
 <td valign="middle"><b><a href="certificates/aws/building-generative-ai-applications-using-amazon-bedrock.pdf">Building Generative AI Applications Using Amazon Bedrock</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/aws/building-language-models-on-aws.pdf"><img src="certificates/aws/building-language-models-on-aws.png" width="112" height="87" alt="Building Language Models on AWS, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/building-language-models-on-aws.pdf">Building Language Models on AWS</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.pdf"><img src="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.png" width="112" height="87" alt="Building Machine Learning Workflows with the Amazon SageMaker AI Python SDK v3, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/building-machine-learning-workflows-with-the-amazon-sagemaker-ai-python-sdk-v3.pdf">Building Machine Learning Workflows with the Amazon SageMaker AI Python SDK v3</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -337,6 +353,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/containers-learning-series-for-amazon-ecs-overview.pdf"><img src="certificates/aws/containers-learning-series-for-amazon-ecs-overview.png" width="112" height="87" alt="Containers Learning Series for Amazon ECS Overview, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/containers-learning-series-for-amazon-ecs-overview.pdf">Containers Learning Series for Amazon ECS Overview</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.pdf"><img src="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.png" width="112" height="87" alt="Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/customizing-and-evaluating-llms-using-amazon-sagemaker-jumpstart.pdf">Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/designing-ai-strategies-for-sap-on-aws.pdf"><img src="certificates/aws/designing-ai-strategies-for-sap-on-aws.png" width="112" height="87" alt="Designing AI Strategies for SAP on AWS, AWS Skill Builder certificate (PDF)"></a></td>
@@ -423,6 +443,14 @@
 <td valign="middle"><b><a href="certificates/aws/getting-started-with-amazon-personalize.pdf">Getting Started with Amazon Personalize</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-aws-for-games-part-i.pdf"><img src="certificates/aws/getting-started-with-aws-for-games-part-i.png" width="112" height="87" alt="Getting Started with AWS for Games – Part I, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/getting-started-with-aws-for-games-part-i.pdf">Getting Started with AWS for Games – Part I</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/getting-started-with-aws-for-games-part-ii.pdf"><img src="certificates/aws/getting-started-with-aws-for-games-part-ii.png" width="112" height="87" alt="Getting Started with AWS for Games – Part II, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/getting-started-with-aws-for-games-part-ii.pdf">Getting Started with AWS for Games – Part II</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/aws/introducing-aws-physical-ai-toolchain.pdf"><img src="certificates/aws/introducing-aws-physical-ai-toolchain.png" width="112" height="87" alt="Introducing AWS Physical AI Toolchain, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/introducing-aws-physical-ai-toolchain.pdf">Introducing AWS Physical AI Toolchain</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -433,6 +461,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/introduction-to-ai-traffic-monetization.pdf"><img src="certificates/aws/introduction-to-ai-traffic-monetization.png" width="112" height="87" alt="Introduction to AI Traffic Monetization, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/introduction-to-ai-traffic-monetization.pdf">Introduction to AI Traffic Monetization</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/introduction-to-amazon-athena.pdf"><img src="certificates/aws/introduction-to-amazon-athena.png" width="112" height="87" alt="Introduction to Amazon Athena, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/introduction-to-amazon-athena.pdf">Introduction to Amazon Athena</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/introduction-to-amazon-quick.pdf"><img src="certificates/aws/introduction-to-amazon-quick.png" width="112" height="87" alt="Introduction to Amazon Quick, AWS Skill Builder certificate (PDF)"></a></td>
@@ -518,6 +550,29 @@
 <td valign="middle" width="128"><a href="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.pdf"><img src="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.png" width="112" height="87" alt="Unlocking Telecom Innovation with AWS: NFVI, CNFI, and Generative AI Use Cases, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/unlocking-telecom-innovation-with-aws-nfvi-cnfi-and-generative-ai-use-cases.pdf">Unlocking Telecom Innovation with AWS: NFVI, CNFI, and Generative AI Use Cases</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.pdf"><img src="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.png" width="112" height="87" alt="Welcome to Generative AI for Australian Government Leaders, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/welcome-to-generative-ai-for-australian-government-leaders.pdf">Welcome to Generative AI for Australian Government Leaders</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
+
+## Uipath
+
+<sub>2 certificates</sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="128">Certificate</th>
+<th align="left" width="560">Course</th>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/uipath/get-started-with-uipath-ai-trust-layer.pdf"><img src="certificates/uipath/get-started-with-uipath-ai-trust-layer.png" width="112" height="79" alt="Get started with UiPath AI Trust Layer, Uipath certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/uipath/get-started-with-uipath-ai-trust-layer.pdf">Get started with UiPath AI Trust Layer</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf"><img src="certificates/uipath/mapping-the-work-with-uipath-cartographer.png" width="112" height="79" alt="Mapping the work with UiPath Cartographer, Uipath certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf">Mapping the work with UiPath Cartographer</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
 </table>
 
 ## Databricks Academy
@@ -562,20 +617,5 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/snowflake/executive-ai-certificate.pdf"><img src="certificates/snowflake/executive-ai-certificate.png" width="112" height="87" alt="Generative and Agentic AI for Executives, Snowflake certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/snowflake/executive-ai-certificate.pdf">Generative and Agentic AI for Executives</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
-</tr>
-</table>
-
-## Uipath
-
-<sub>1 certificate</sub>
-
-<table width="100%">
-<tr>
-<th align="left" width="128">Certificate</th>
-<th align="left" width="560">Course</th>
-</tr>
-<tr>
-<td valign="middle" width="128"><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf"><img src="certificates/uipath/mapping-the-work-with-uipath-cartographer.png" width="112" height="79" alt="Mapping the work with UiPath Cartographer, Uipath certificate (PDF)"></a></td>
-<td valign="middle"><b><a href="certificates/uipath/mapping-the-work-with-uipath-cartographer.pdf">Mapping the work with UiPath Cartographer</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 </table>
