@@ -9,14 +9,14 @@
 
 <p align="center">
   <img alt="43 verified credentials" src="https://img.shields.io/badge/verified%20credentials-43-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="398 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-398-6B7A99?style=for-the-badge&labelColor=14213D">
-  <img alt="441 certificates in total" src="https://img.shields.io/badge/total-441-14213D?style=for-the-badge&labelColor=14213D">
+  <img alt="452 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-452-6B7A99?style=for-the-badge&labelColor=14213D">
+  <img alt="495 certificates in total" src="https://img.shields.io/badge/total-495-14213D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#simplilearn-skillup">Simplilearn&nbsp;SkillUp</a>&nbsp;(3) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#google-skills">Google&nbsp;Skills</a>&nbsp;(2) · <a href="#indiana-university-genai-101">Indiana&nbsp;University&nbsp;GenAI&nbsp;101</a>&nbsp;(1) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1) · <a href="#sas-learn">SAS&nbsp;Learn</a>&nbsp;(1)</p>
 
-<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#the-open-university-openlearn">The&nbsp;Open&nbsp;University&nbsp;OpenLearn</a>&nbsp;(266) · <a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(106) · <a href="#uipath-academy">UiPath&nbsp;Academy</a>&nbsp;(23) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
+<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#the-open-university-openlearn">The&nbsp;Open&nbsp;University&nbsp;OpenLearn</a>&nbsp;(315) · <a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(106) · <a href="#uipath-academy">UiPath&nbsp;Academy</a>&nbsp;(23) · <a href="#hp-life">HP&nbsp;LIFE</a>&nbsp;(5) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
 
 ## LangChain Academy
 
@@ -299,7 +299,7 @@
 
 ## The Open University OpenLearn
 
-<sub>266 certificates · <a href="https://www.open.edu/openlearn">www.open.edu/openlearn</a></sub>
+<sub>315 certificates · <a href="https://www.open.edu/openlearn">www.open.edu/openlearn</a></sub>
 
 <table width="100%">
 <tr>
@@ -383,6 +383,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/an-introduction-to-social-work-law-statement.pdf">An introduction to social work law</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/animals-at-the-extremes-polar-biology-statement.pdf"><img src="certificates/openlearn/animals-at-the-extremes-polar-biology-statement.png" width="112" height="158" alt="Animals at the extremes: polar biology, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/animals-at-the-extremes-polar-biology-statement.pdf">Animals at the extremes: polar biology</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/applying-social-work-law-to-asylum-and-immigration-statement.pdf"><img src="certificates/openlearn/applying-social-work-law-to-asylum-and-immigration-statement.png" width="112" height="158" alt="Applying social work law to asylum and immigration, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/applying-social-work-law-to-asylum-and-immigration-statement.pdf">Applying social work law to asylum and immigration</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -407,6 +411,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/approaching-leadership-with-care-statement.pdf">Approaching leadership with care</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/aquatic-mammals-statement.pdf"><img src="certificates/openlearn/aquatic-mammals-statement.png" width="112" height="158" alt="Aquatic mammals, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/aquatic-mammals-statement.pdf">Aquatic mammals</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/astronomy-images-of-the-universe-statement.pdf"><img src="certificates/openlearn/astronomy-images-of-the-universe-statement.png" width="112" height="158" alt="Astronomy: images of the Universe, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/astronomy-images-of-the-universe-statement.pdf">Astronomy: images of the Universe</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -417,6 +425,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/beginners-chinese-a-taster-course-statement.pdf"><img src="certificates/openlearn/beginners-chinese-a-taster-course-statement.png" width="112" height="158" alt="Beginners’ Chinese: a taster course, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/beginners-chinese-a-taster-course-statement.pdf">Beginners’ Chinese: a taster course</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/beginners-tamil-a-taster-course-statement.pdf"><img src="certificates/openlearn/beginners-tamil-a-taster-course-statement.png" width="112" height="158" alt="Beginners’ Tamil: a taster course, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/beginners-tamil-a-taster-course-statement.pdf">Beginners’ Tamil: a taster course</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/biological-psychological-and-social-complexities-in-childhood-development-statement.pdf"><img src="certificates/openlearn/biological-psychological-and-social-complexities-in-childhood-development-statement.png" width="112" height="158" alt="Biological, psychological and social complexities in childhood development, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -453,6 +465,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/capacity-and-demand-management-statement.pdf"><img src="certificates/openlearn/capacity-and-demand-management-statement.png" width="112" height="158" alt="Capacity and demand management, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/capacity-and-demand-management-statement.pdf">Capacity and demand management</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/careers-education-and-guidance-statement.pdf"><img src="certificates/openlearn/careers-education-and-guidance-statement.png" width="112" height="158" alt="Careers education and guidance, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/careers-education-and-guidance-statement.pdf">Careers education and guidance</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/caring-for-an-older-family-member-with-learning-disabilities-statement.pdf"><img src="certificates/openlearn/caring-for-an-older-family-member-with-learning-disabilities-statement.png" width="112" height="158" alt="Caring for an older family member with learning disabilities, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -495,6 +511,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/coaching-neurodivergent-athletes-statement.pdf">Coaching neurodivergent athletes</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/collective-leadership-statement.pdf"><img src="certificates/openlearn/collective-leadership-statement.png" width="112" height="158" alt="Collective leadership, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/collective-leadership-statement.pdf">Collective leadership</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/companies-and-financial-accounting-statement.pdf"><img src="certificates/openlearn/companies-and-financial-accounting-statement.png" width="112" height="158" alt="Companies and financial accounting, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/companies-and-financial-accounting-statement.pdf">Companies and financial accounting</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -513,6 +533,14 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/corporate-fraud-and-criminal-behaviour-statement.pdf"><img src="certificates/openlearn/corporate-fraud-and-criminal-behaviour-statement.png" width="112" height="158" alt="Corporate fraud and criminal behaviour, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/corporate-fraud-and-criminal-behaviour-statement.pdf">Corporate fraud and criminal behaviour</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/crime-fiction-in-french-le-polar-fran-ais-statement.pdf"><img src="certificates/openlearn/crime-fiction-in-french-le-polar-fran-ais-statement.png" width="112" height="158" alt="Crime fiction in French: le polar français, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/crime-fiction-in-french-le-polar-fran-ais-statement.pdf">Crime fiction in French: le polar français</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/critical-criminology-and-the-social-sciences-statement.pdf"><img src="certificates/openlearn/critical-criminology-and-the-social-sciences-statement.png" width="112" height="158" alt="Critical criminology and the social sciences, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/critical-criminology-and-the-social-sciences-statement.pdf">Critical criminology and the social sciences</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/critically-exploring-psychology-statement.pdf"><img src="certificates/openlearn/critically-exploring-psychology-statement.png" width="112" height="158" alt="Critically exploring psychology, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -579,6 +607,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/discovering-music-through-listening-statement.pdf">Discovering music through listening</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/discovering-music-the-blues-statement.pdf"><img src="certificates/openlearn/discovering-music-the-blues-statement.png" width="112" height="158" alt="Discovering music: the blues, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/discovering-music-the-blues-statement.pdf">Discovering music: the blues</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/diversity-in-religion-islam-statement.pdf"><img src="certificates/openlearn/diversity-in-religion-islam-statement.png" width="112" height="158" alt="Diversity in religion: Islam, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/diversity-in-religion-islam-statement.pdf">Diversity in religion: Islam</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -593,6 +625,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/early-years-team-work-and-leadership-statement.pdf"><img src="certificates/openlearn/early-years-team-work-and-leadership-statement.png" width="112" height="158" alt="Early years team work and leadership, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/early-years-team-work-and-leadership-statement.pdf">Early years team work and leadership</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/eating-for-the-environment-statement.pdf"><img src="certificates/openlearn/eating-for-the-environment-statement.png" width="112" height="158" alt="Eating for the environment, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/eating-for-the-environment-statement.pdf">Eating for the environment</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/effective-writing-in-professional-social-work-practice-statement.pdf"><img src="certificates/openlearn/effective-writing-in-professional-social-work-practice-statement.png" width="112" height="158" alt="Effective writing in professional social work practice, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -643,6 +679,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/exploring-ancient-greek-religion-statement.pdf">Exploring ancient Greek religion</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/exploring-books-for-children-words-and-pictures-statement.pdf"><img src="certificates/openlearn/exploring-books-for-children-words-and-pictures-statement.png" width="112" height="158" alt="Exploring books for children: words and pictures, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/exploring-books-for-children-words-and-pictures-statement.pdf">Exploring books for children: words and pictures</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/exploring-cells-with-digital-fluorescence-microscopy-statement.pdf"><img src="certificates/openlearn/exploring-cells-with-digital-fluorescence-microscopy-statement.png" width="112" height="158" alt="Exploring cells with digital fluorescence microscopy, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/exploring-cells-with-digital-fluorescence-microscopy-statement.pdf">Exploring cells with digital fluorescence microscopy</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -661,6 +701,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/exploring-data-graphs-and-numerical-summaries-statement.pdf"><img src="certificates/openlearn/exploring-data-graphs-and-numerical-summaries-statement.png" width="112" height="158" alt="Exploring data: Graphs and numerical summaries, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/exploring-data-graphs-and-numerical-summaries-statement.pdf">Exploring data: Graphs and numerical summaries</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/exploring-economics-the-secret-life-of-t-shirts-statement.pdf"><img src="certificates/openlearn/exploring-economics-the-secret-life-of-t-shirts-statement.png" width="112" height="158" alt="Exploring economics: the secret life of t-shirts, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/exploring-economics-the-secret-life-of-t-shirts-statement.pdf">Exploring economics: the secret life of t-shirts</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/exploring-evidence-based-policing-statement.pdf"><img src="certificates/openlearn/exploring-evidence-based-policing-statement.png" width="112" height="158" alt="Exploring evidence-based policing, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -695,6 +739,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/financial-statement-analysis-and-interpretation-statement.pdf">Financial statement analysis and interpretation</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/fire-ecology-statement.pdf"><img src="certificates/openlearn/fire-ecology-statement.png" width="112" height="158" alt="Fire ecology, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/fire-ecology-statement.pdf">Fire ecology</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/fundamentals-of-cost-accounting-and-environmental-statement.pdf"><img src="certificates/openlearn/fundamentals-of-cost-accounting-and-environmental-statement.png" width="112" height="158" alt="Fundamentals of cost accounting and environmental management accounting, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/fundamentals-of-cost-accounting-and-environmental-statement.pdf">Fundamentals of cost accounting and environmental management accounting</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -707,12 +755,80 @@
 <td valign="middle"><b><a href="certificates/openlearn/getting-started-on-ancient-greek-statement.pdf">Getting started on ancient Greek</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-chinese-1-statement.pdf"><img src="certificates/openlearn/getting-started-with-chinese-1-statement.png" width="112" height="158" alt="Getting started with Chinese 1, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-chinese-1-statement.pdf">Getting started with Chinese 1</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-chinese-2-statement.pdf"><img src="certificates/openlearn/getting-started-with-chinese-2-statement.png" width="112" height="158" alt="Getting started with Chinese 2, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-chinese-2-statement.pdf">Getting started with Chinese 2</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-chinese-3-statement.pdf"><img src="certificates/openlearn/getting-started-with-chinese-3-statement.png" width="112" height="158" alt="Getting started with Chinese 3, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-chinese-3-statement.pdf">Getting started with Chinese 3</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-chinese-business-culture-essentials-statement.pdf"><img src="certificates/openlearn/getting-started-with-chinese-business-culture-essentials-statement.png" width="112" height="158" alt="Getting started with Chinese business culture essentials, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-chinese-business-culture-essentials-statement.pdf">Getting started with Chinese business culture essentials</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-french-1-statement.pdf"><img src="certificates/openlearn/getting-started-with-french-1-statement.png" width="112" height="158" alt="Getting started with French 1, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-french-1-statement.pdf">Getting started with French 1</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-french-2-statement.pdf"><img src="certificates/openlearn/getting-started-with-french-2-statement.png" width="112" height="158" alt="Getting started with French 2, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-french-2-statement.pdf">Getting started with French 2</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-french-3-statement.pdf"><img src="certificates/openlearn/getting-started-with-french-3-statement.png" width="112" height="158" alt="Getting started with French 3, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-french-3-statement.pdf">Getting started with French 3</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-german-1-statement.pdf"><img src="certificates/openlearn/getting-started-with-german-1-statement.png" width="112" height="158" alt="Getting started with German 1, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-german-1-statement.pdf">Getting started with German 1</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-german-2-statement.pdf"><img src="certificates/openlearn/getting-started-with-german-2-statement.png" width="112" height="158" alt="Getting started with German 2, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-german-2-statement.pdf">Getting started with German 2</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-german-3-statement.pdf"><img src="certificates/openlearn/getting-started-with-german-3-statement.png" width="112" height="158" alt="Getting started with German 3, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-german-3-statement.pdf">Getting started with German 3</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-italian-1-statement.pdf"><img src="certificates/openlearn/getting-started-with-italian-1-statement.png" width="112" height="158" alt="Getting started with Italian 1, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-italian-1-statement.pdf">Getting started with Italian 1</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-italian-2-statement.pdf"><img src="certificates/openlearn/getting-started-with-italian-2-statement.png" width="112" height="158" alt="Getting started with Italian 2, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-italian-2-statement.pdf">Getting started with Italian 2</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-italian-3-statement.pdf"><img src="certificates/openlearn/getting-started-with-italian-3-statement.png" width="112" height="158" alt="Getting started with Italian 3, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-italian-3-statement.pdf">Getting started with Italian 3</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-jamovi-statement.pdf"><img src="certificates/openlearn/getting-started-with-jamovi-statement.png" width="112" height="158" alt="Getting started with Jamovi, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/getting-started-with-jamovi-statement.pdf">Getting started with Jamovi</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-spanish-1-statement.pdf"><img src="certificates/openlearn/getting-started-with-spanish-1-statement.png" width="112" height="158" alt="Getting started with Spanish 1, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-spanish-1-statement.pdf">Getting started with Spanish 1</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-spanish-2-statement.pdf"><img src="certificates/openlearn/getting-started-with-spanish-2-statement.png" width="112" height="158" alt="Getting started with Spanish 2, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-spanish-2-statement.pdf">Getting started with Spanish 2</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/getting-started-with-spanish-3-statement.pdf"><img src="certificates/openlearn/getting-started-with-spanish-3-statement.png" width="112" height="158" alt="Getting started with Spanish 3, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/getting-started-with-spanish-3-statement.pdf">Getting started with Spanish 3</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/global-challenges-in-practice-designing-a-development-intervention-statement.pdf"><img src="certificates/openlearn/global-challenges-in-practice-designing-a-development-intervention-statement.png" width="112" height="158" alt="Global challenges in practice: designing a development intervention, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/global-challenges-in-practice-designing-a-development-intervention-statement.pdf">Global challenges in practice: designing a development intervention</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/global-perspectives-on-primary-education-statement.pdf"><img src="certificates/openlearn/global-perspectives-on-primary-education-statement.png" width="112" height="158" alt="Global perspectives on primary education, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/global-perspectives-on-primary-education-statement.pdf">Global perspectives on primary education</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/gweithio-hybrid-cynllunio-ar-gyfer-y-dyfodol-statement.pdf"><img src="certificates/openlearn/gweithio-hybrid-cynllunio-ar-gyfer-y-dyfodol-statement.png" width="112" height="158" alt="Gweithio hybrid: cynllunio ar gyfer y dyfodol, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -733,6 +849,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/gweithio-hybrid-sgiliau-ar-gyfer-trawsnewid-digidol-statement.pdf"><img src="certificates/openlearn/gweithio-hybrid-sgiliau-ar-gyfer-trawsnewid-digidol-statement.png" width="112" height="158" alt="Gweithio hybrid: sgiliau ar gyfer trawsnewid digidol, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/gweithio-hybrid-sgiliau-ar-gyfer-trawsnewid-digidol-statement.pdf">Gweithio hybrid: sgiliau ar gyfer trawsnewid digidol</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/health-and-wellbeing-in-the-ancient-world-statement.pdf"><img src="certificates/openlearn/health-and-wellbeing-in-the-ancient-world-statement.png" width="112" height="158" alt="Health and wellbeing in the ancient world, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/health-and-wellbeing-in-the-ancient-world-statement.pdf">Health and wellbeing in the ancient world</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/herodotus-and-the-invention-of-history-statement.pdf"><img src="certificates/openlearn/herodotus-and-the-invention-of-history-statement.png" width="112" height="158" alt="Herodotus and the invention of history, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -851,6 +971,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/introducing-key-global-development-challenges-statement.pdf">Introducing key global development challenges</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/introducing-mammals-statement.pdf"><img src="certificates/openlearn/introducing-mammals-statement.png" width="112" height="158" alt="Introducing mammals, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/introducing-mammals-statement.pdf">Introducing mammals</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/introducing-music-research-statement.pdf"><img src="certificates/openlearn/introducing-music-research-statement.png" width="112" height="158" alt="Introducing music research, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/introducing-music-research-statement.pdf">Introducing music research</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -867,8 +991,16 @@
 <td valign="middle"><b><a href="certificates/openlearn/introducing-social-care-and-social-work-statement.pdf">Introducing social care and social work</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/introducing-social-work-a-starter-kit-statement.pdf"><img src="certificates/openlearn/introducing-social-work-a-starter-kit-statement.png" width="112" height="158" alt="Introducing social work: a starter kit, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/introducing-social-work-a-starter-kit-statement.pdf">Introducing social work: a starter kit</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/introducing-technology-and-innovation-management-statement.pdf"><img src="certificates/openlearn/introducing-technology-and-innovation-management-statement.png" width="112" height="158" alt="Introducing technology and innovation management, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/introducing-technology-and-innovation-management-statement.pdf">Introducing technology and innovation management</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/introducing-the-environment-ecology-and-ecosystems-statement.pdf"><img src="certificates/openlearn/introducing-the-environment-ecology-and-ecosystems-statement.png" width="112" height="158" alt="Introducing the environment: Ecology and ecosystems, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/introducing-the-environment-ecology-and-ecosystems-statement.pdf">Introducing the environment: Ecology and ecosystems</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/introducing-the-psychology-of-our-relationships-with-fictional-villains-statement.pdf"><img src="certificates/openlearn/introducing-the-psychology-of-our-relationships-with-fictional-villains-statement.png" width="112" height="158" alt="Introducing the psychology of our relationships with fictional villains, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -883,8 +1015,20 @@
 <td valign="middle"><b><a href="certificates/openlearn/introducing-vectors-for-engineering-applications-statement.pdf">Introducing vectors for engineering applications</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/introduction-to-arabic-statement.pdf"><img src="certificates/openlearn/introduction-to-arabic-statement.png" width="112" height="158" alt="Introduction to Arabic, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/introduction-to-arabic-statement.pdf">Introduction to Arabic</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/introduction-to-bookkeeping-and-accounting-statement.pdf"><img src="certificates/openlearn/introduction-to-bookkeeping-and-accounting-statement.png" width="112" height="158" alt="Introduction to bookkeeping and accounting, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/introduction-to-bookkeeping-and-accounting-statement.pdf">Introduction to bookkeeping and accounting</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/introduction-to-business-agility-statement.pdf"><img src="certificates/openlearn/introduction-to-business-agility-statement.png" width="112" height="158" alt="Introduction to business agility, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/introduction-to-business-agility-statement.pdf">Introduction to business agility</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/introduction-to-child-psychology-statement.pdf"><img src="certificates/openlearn/introduction-to-child-psychology-statement.png" width="112" height="158" alt="Introduction to child psychology, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/introduction-to-child-psychology-statement.pdf">Introduction to child psychology</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/introduction-to-complex-analysis-statement.pdf"><img src="certificates/openlearn/introduction-to-complex-analysis-statement.png" width="112" height="158" alt="Introduction to complex analysis, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -975,12 +1119,20 @@
 <td valign="middle"><b><a href="certificates/openlearn/listening-for-form-in-popular-music-statement.pdf">Listening for form in popular music</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/lottery-of-birth-statement.pdf"><img src="certificates/openlearn/lottery-of-birth-statement.png" width="112" height="158" alt="Lottery of birth, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/lottery-of-birth-statement.pdf">Lottery of birth</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/machine-translation-in-language-learning-and-teaching-statement.pdf"><img src="certificates/openlearn/machine-translation-in-language-learning-and-teaching-statement.png" width="112" height="158" alt="Machine translation in language learning and teaching, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/machine-translation-in-language-learning-and-teaching-statement.pdf">Machine translation in language learning and teaching</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/machines-minds-and-computers-statement.pdf"><img src="certificates/openlearn/machines-minds-and-computers-statement.png" width="112" height="158" alt="Machines, minds and computers, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/machines-minds-and-computers-statement.pdf">Machines, minds and computers</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/making-sense-of-ourselves-statement.pdf"><img src="certificates/openlearn/making-sense-of-ourselves-statement.png" width="112" height="158" alt="Making sense of ourselves, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/making-sense-of-ourselves-statement.pdf">Making sense of ourselves</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/making-social-media-work-in-higher-education-statement.pdf"><img src="certificates/openlearn/making-social-media-work-in-higher-education-statement.png" width="112" height="158" alt="Making social media work in Higher Education, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -999,6 +1151,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/mental-health-in-society-statement.pdf">Mental health in society</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/microbes-friend-or-foe-statement.pdf"><img src="certificates/openlearn/microbes-friend-or-foe-statement.png" width="112" height="158" alt="Microbes – friend or foe?, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/microbes-friend-or-foe-statement.pdf">Microbes – friend or foe?</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/midlife-mot-wealth-work-and-wellbeing-statement.pdf"><img src="certificates/openlearn/midlife-mot-wealth-work-and-wellbeing-statement.png" width="112" height="158" alt="Midlife MOT: wealth, work and wellbeing, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/midlife-mot-wealth-work-and-wellbeing-statement.pdf">Midlife MOT: wealth, work and wellbeing</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -1013,6 +1169,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/organisations-and-the-financial-system-statement.pdf"><img src="certificates/openlearn/organisations-and-the-financial-system-statement.png" width="112" height="158" alt="Organisations and the financial system, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/organisations-and-the-financial-system-statement.pdf">Organisations and the financial system</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/perspectives-on-social-work-individual-stories-statement.pdf"><img src="certificates/openlearn/perspectives-on-social-work-individual-stories-statement.png" width="112" height="158" alt="Perspectives on social work: individual stories, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/perspectives-on-social-work-individual-stories-statement.pdf">Perspectives on social work: individual stories</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/physical-and-mental-health-for-young-children-statement.pdf"><img src="certificates/openlearn/physical-and-mental-health-for-young-children-statement.png" width="112" height="158" alt="Physical and mental health for young children, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -1063,8 +1223,16 @@
 <td valign="middle"><b><a href="certificates/openlearn/race-and-youth-policy-working-with-young-people-statement.pdf">Race and Youth Policy: working with young people</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/reading-shakespeare-s-as-you-like-it-statement.pdf"><img src="certificates/openlearn/reading-shakespeare-s-as-you-like-it-statement.png" width="112" height="158" alt="Reading Shakespeare&#x27;s As You Like It, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/reading-shakespeare-s-as-you-like-it-statement.pdf">Reading Shakespeare&#x27;s As You Like It</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/retirement-planning-made-easy-statement.pdf"><img src="certificates/openlearn/retirement-planning-made-easy-statement.png" width="112" height="158" alt="Retirement planning made easy, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/retirement-planning-made-easy-statement.pdf">Retirement planning made easy</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/scales-in-space-and-time-statement.pdf"><img src="certificates/openlearn/scales-in-space-and-time-statement.png" width="112" height="158" alt="Scales in space and time, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/scales-in-space-and-time-statement.pdf">Scales in space and time</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/simone-de-beauvoir-and-the-feminist-revolution-statement.pdf"><img src="certificates/openlearn/simone-de-beauvoir-and-the-feminist-revolution-statement.png" width="112" height="158" alt="Simone de Beauvoir and the feminist revolution, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -1103,12 +1271,20 @@
 <td valign="middle"><b><a href="certificates/openlearn/start-writing-fiction-statement.pdf">Start writing fiction</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/step-up-to-leadership-statement.pdf"><img src="certificates/openlearn/step-up-to-leadership-statement.png" width="112" height="158" alt="Step up to leadership, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/step-up-to-leadership-statement.pdf">Step up to leadership</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/studying-mammals-plant-predators-statement.pdf"><img src="certificates/openlearn/studying-mammals-plant-predators-statement.png" width="112" height="158" alt="Studying mammals: Plant predators, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/studying-mammals-plant-predators-statement.pdf">Studying mammals: Plant predators</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/successful-it-systems-statement.pdf"><img src="certificates/openlearn/successful-it-systems-statement.png" width="112" height="158" alt="Successful IT systems, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/successful-it-systems-statement.pdf">Successful IT systems</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/supporting-and-developing-resilience-in-social-work-statement.pdf"><img src="certificates/openlearn/supporting-and-developing-resilience-in-social-work-statement.png" width="112" height="158" alt="Supporting and developing resilience in social work, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/supporting-and-developing-resilience-in-social-work-statement.pdf">Supporting and developing resilience in social work</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/supporting-babies-and-toddlers-statement.pdf"><img src="certificates/openlearn/supporting-babies-and-toddlers-statement.png" width="112" height="158" alt="Supporting babies and toddlers, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -1159,6 +1335,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/teaching-assistants-support-in-action-wales-statement.pdf">Teaching assistants: support in action (Wales)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/teaching-spanish-pronunciation-statement.pdf"><img src="certificates/openlearn/teaching-spanish-pronunciation-statement.png" width="112" height="158" alt="Teaching Spanish pronunciation, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/teaching-spanish-pronunciation-statement.pdf">Teaching Spanish pronunciation</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/teaching-the-first-world-war-statement.pdf"><img src="certificates/openlearn/teaching-the-first-world-war-statement.png" width="112" height="158" alt="Teaching the First World War, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/teaching-the-first-world-war-statement.pdf">Teaching the First World War</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -1207,6 +1387,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/the-history-of-female-protest-and-suffrage-in-the-uk-statement.pdf">The history of female protest and suffrage in the UK</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/the-importance-of-interpersonal-skills-statement.pdf"><img src="certificates/openlearn/the-importance-of-interpersonal-skills-statement.png" width="112" height="158" alt="The importance of interpersonal skills, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/the-importance-of-interpersonal-skills-statement.pdf">The importance of interpersonal skills</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/the-many-guises-of-the-emperor-augustus-statement.pdf"><img src="certificates/openlearn/the-many-guises-of-the-emperor-augustus-statement.png" width="112" height="158" alt="The many guises of the emperor Augustus, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/the-many-guises-of-the-emperor-augustus-statement.pdf">The many guises of the emperor Augustus</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -1247,6 +1431,10 @@
 <td valign="middle"><b><a href="certificates/openlearn/understanding-devolution-in-wales-statement.pdf">Understanding devolution in Wales</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/understanding-organisational-value-statement.pdf"><img src="certificates/openlearn/understanding-organisational-value-statement.png" width="112" height="158" alt="Understanding organisational value, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/understanding-organisational-value-statement.pdf">Understanding organisational value</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/understanding-pcso-powers-statement.pdf"><img src="certificates/openlearn/understanding-pcso-powers-statement.png" width="112" height="158" alt="Understanding PCSO powers, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/understanding-pcso-powers-statement.pdf">Understanding PCSO powers</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
@@ -1265,6 +1453,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/unsolved-problems-in-cosmology-statement.pdf"><img src="certificates/openlearn/unsolved-problems-in-cosmology-statement.png" width="112" height="158" alt="Unsolved problems in cosmology, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/unsolved-problems-in-cosmology-statement.pdf">Unsolved problems in cosmology</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/upper-intermediate-french-discovering-french-cinema-statement.pdf"><img src="certificates/openlearn/upper-intermediate-french-discovering-french-cinema-statement.png" width="112" height="158" alt="Upper intermediate French: discovering French cinema, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/upper-intermediate-french-discovering-french-cinema-statement.pdf">Upper intermediate French: discovering French cinema</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/using-data-to-aid-organisational-change-statement.pdf"><img src="certificates/openlearn/using-data-to-aid-organisational-change-statement.png" width="112" height="158" alt="Using data to aid organisational change, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -1337,6 +1529,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/ymwybyddiaeth-ofalgar-ym-maes-iechyd-meddwl-ac-mewn-carchardai-statement.pdf"><img src="certificates/openlearn/ymwybyddiaeth-ofalgar-ym-maes-iechyd-meddwl-ac-mewn-carchardai-statement.png" width="112" height="158" alt="Ymwybyddiaeth ofalgar ym maes iechyd meddwl ac mewn carchardai, The Open University OpenLearn certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/openlearn/ymwybyddiaeth-ofalgar-ym-maes-iechyd-meddwl-ac-mewn-carchardai-statement.pdf">Ymwybyddiaeth ofalgar ym maes iechyd meddwl ac mewn carchardai</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/you-and-your-money-statement.pdf"><img src="certificates/openlearn/you-and-your-money-statement.png" width="112" height="158" alt="You and your money, The Open University OpenLearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/you-and-your-money-statement.pdf">You and your money</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/openlearn/you-and-your-world-introducing-the-social-sciences-statement.pdf"><img src="certificates/openlearn/you-and-your-world-introducing-the-social-sciences-statement.png" width="112" height="158" alt="You and your world: Introducing the social sciences, The Open University OpenLearn certificate (PDF)"></a></td>
@@ -1907,6 +2103,37 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/uipath/uipath-unified-build-october-2025-updates.pdf"><img src="certificates/uipath/uipath-unified-build-october-2025-updates.png" width="112" height="79" alt="UiPath Unified Build October 2025 updates, UiPath Academy certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/uipath/uipath-unified-build-october-2025-updates.pdf">UiPath Unified Build October 2025 updates</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
+
+## HP LIFE
+
+<sub>5 certificates · <a href="https://www.life-global.org">www.life-global.org</a></sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="128">Certificate</th>
+<th align="left" width="560">Course</th>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/hplife/customer-relationship-management.pdf"><img src="certificates/hplife/customer-relationship-management.png" width="112" height="79" alt="Customer Relationship Management, HP LIFE certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/hplife/customer-relationship-management.pdf">Customer Relationship Management</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/hplife/finding-funding.pdf"><img src="certificates/hplife/finding-funding.png" width="112" height="79" alt="Finding Funding, HP LIFE certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/hplife/finding-funding.pdf">Finding Funding</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/hplife/inventory-management.pdf"><img src="certificates/hplife/inventory-management.png" width="112" height="79" alt="Inventory Management, HP LIFE certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/hplife/inventory-management.pdf">Inventory Management</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/hplife/profit-and-loss.pdf"><img src="certificates/hplife/profit-and-loss.png" width="112" height="79" alt="Profit and Loss, HP LIFE certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/hplife/profit-and-loss.pdf">Profit and Loss</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/hplife/social-media-marketing.pdf"><img src="certificates/hplife/social-media-marketing.png" width="112" height="79" alt="Social Media Marketing, HP LIFE certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/hplife/social-media-marketing.pdf">Social Media Marketing</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 </table>
 
