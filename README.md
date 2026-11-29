@@ -9,14 +9,14 @@
 
 <p align="center">
   <img alt="36 verified credentials" src="https://img.shields.io/badge/verified%20credentials-36-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="73 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-73-6B7A99?style=for-the-badge&labelColor=14213D">
-  <img alt="109 certificates in total" src="https://img.shields.io/badge/total-109-14213D?style=for-the-badge&labelColor=14213D">
+  <img alt="75 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-75-6B7A99?style=for-the-badge&labelColor=14213D">
+  <img alt="111 certificates in total" src="https://img.shields.io/badge/total-111-14213D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
 
-<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(69) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1) · <a href="#uipath">Uipath</a>&nbsp;(1)</p>
+<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(71) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1) · <a href="#uipath">Uipath</a>&nbsp;(1)</p>
 
 ## LangChain Academy
 
@@ -227,7 +227,7 @@
 
 ## AWS Skill Builder
 
-<sub>69 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
+<sub>71 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
 
 <table width="100%">
 <tr>
@@ -257,6 +257,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-connect-ai-customer-engagement.pdf"><img src="certificates/aws/amazon-connect-ai-customer-engagement.png" width="112" height="87" alt="Amazon Connect AI Customer Engagement, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/amazon-connect-ai-customer-engagement.pdf">Amazon Connect AI Customer Engagement</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/amazon-emr-getting-started.pdf"><img src="certificates/aws/amazon-emr-getting-started.png" width="112" height="87" alt="Amazon EMR Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/amazon-emr-getting-started.pdf">Amazon EMR Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/amazon-sagemaker-ai-getting-started.pdf"><img src="certificates/aws/amazon-sagemaker-ai-getting-started.png" width="112" height="87" alt="Amazon SageMaker AI Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
@@ -325,6 +329,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.pdf"><img src="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.png" width="112" height="87" alt="Building Safe Generative AI Applications with Amazon Bedrock Guardrails, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/building-safe-generative-ai-applications-with-amazon-bedrock-guardrails.pdf">Building Safe Generative AI Applications with Amazon Bedrock Guardrails</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.pdf"><img src="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.png" width="112" height="87" alt="Connecting Systems and Machines to AWS for Industrial Manufacturing, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/connecting-systems-and-machines-to-aws-for-industrial-manufacturing.pdf">Connecting Systems and Machines to AWS for Industrial Manufacturing</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/containers-learning-series-for-amazon-ecs-overview.pdf"><img src="certificates/aws/containers-learning-series-for-amazon-ecs-overview.png" width="112" height="87" alt="Containers Learning Series for Amazon ECS Overview, AWS Skill Builder certificate (PDF)"></a></td>
