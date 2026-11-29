@@ -8,15 +8,15 @@
 # Brandi Schoemaker — Certifications
 
 <p align="center">
-  <img alt="38 verified credentials" src="https://img.shields.io/badge/verified%20credentials-38-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="93 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-93-6B7A99?style=for-the-badge&labelColor=14213D">
-  <img alt="131 certificates in total" src="https://img.shields.io/badge/total-131-14213D?style=for-the-badge&labelColor=14213D">
+  <img alt="39 verified credentials" src="https://img.shields.io/badge/verified%20credentials-39-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="95 certificate PDFs" src="https://img.shields.io/badge/certificate%20PDFs-95-6B7A99?style=for-the-badge&labelColor=14213D">
+  <img alt="134 certificates in total" src="https://img.shields.io/badge/total-134-14213D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#google-cloud-skills-boost">Google&nbsp;Cloud&nbsp;Skills&nbsp;Boost</a>&nbsp;(2) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
+<p align="center"><strong>Verified at the issuer</strong><br><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#google-cloud-skills-boost">Google&nbsp;Cloud&nbsp;Skills&nbsp;Boost</a>&nbsp;(2) · <a href="#iugenai">Iugenai</a>&nbsp;(1) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
 
-<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(88) · <a href="#uipath">Uipath</a>&nbsp;(2) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
+<p align="center"><strong>Certificates of completion (PDF)</strong><br><a href="#aws-skill-builder">AWS&nbsp;Skill&nbsp;Builder</a>&nbsp;(89) · <a href="#uipath">Uipath</a>&nbsp;(2) · <a href="#databricks-academy">Databricks&nbsp;Academy</a>&nbsp;(1) · <a href="#openlearn">Openlearn</a>&nbsp;(1) · <a href="#palo-alto-networks">Palo&nbsp;Alto&nbsp;Networks</a>&nbsp;(1) · <a href="#snowflake">Snowflake</a>&nbsp;(1)</p>
 
 ## LangChain Academy
 
@@ -221,6 +221,21 @@
 </tr>
 </table>
 
+## Iugenai
+
+<sub>1 credential</sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="80">Badge</th>
+<th align="left" width="240">Credential</th>
+</tr>
+<tr>
+<td valign="middle" width="80"><a href="https://iu.badges.parchment.com/public/assertions/eXCOyy6KSL---HtWeaqlcw"><img src="badges/iugenai/public-genai-101.png" width="64" height="64" alt="Kelley Executive Education Programs: Public GenAI 101, Iugenai badge"></a></td>
+<td valign="middle"><b><a href="https://iu.badges.parchment.com/public/assertions/eXCOyy6KSL---HtWeaqlcw">Kelley Executive Education Programs: Public GenAI 101</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
+
 ## Redis University
 
 <sub>1 credential · <a href="https://university.redis.io">university.redis.io</a></sub>
@@ -246,7 +261,7 @@
 
 ## AWS Skill Builder
 
-<sub>88 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
+<sub>89 certificates · <a href="https://skillbuilder.aws">skillbuilder.aws</a></sub>
 
 <table width="100%">
 <tr>
@@ -340,6 +355,10 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-glue-getting-started.pdf"><img src="certificates/aws/aws-glue-getting-started.png" width="112" height="87" alt="AWS Glue Getting Started, AWS Skill Builder certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/aws/aws-glue-getting-started.pdf">AWS Glue Getting Started</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e2-implementation-and-integration.pdf"><img src="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e2-implementation-and-integration.png" width="112" height="87" alt="AWS Power Hour: Generative AI For Developers | S1 E2 | Implementation and Integration, AWS Skill Builder certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/aws/aws-power-hour-generative-ai-for-developers-s1-e2-implementation-and-integration.pdf">AWS Power Hour: Generative AI For Developers | S1 E2 | Implementation and Integration</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
 </tr>
 <tr>
 <td valign="middle" width="128"><a href="certificates/aws/aws-security-securing-generative-ai-on-aws.pdf"><img src="certificates/aws/aws-security-securing-generative-ai-on-aws.png" width="112" height="87" alt="AWS Security: Securing Generative AI on AWS, AWS Skill Builder certificate (PDF)"></a></td>
@@ -638,6 +657,21 @@
 <tr>
 <td valign="middle" width="128"><a href="certificates/databricks/ai-agent-fundamentals-certificate.pdf"><img src="certificates/databricks/ai-agent-fundamentals-certificate.png" width="112" height="79" alt="AI Agent Fundamentals, Databricks Academy certificate (PDF)"></a></td>
 <td valign="middle"><b><a href="certificates/databricks/ai-agent-fundamentals-certificate.pdf">AI Agent Fundamentals</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
+
+## Openlearn
+
+<sub>1 certificate</sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="128">Certificate</th>
+<th align="left" width="560">Course</th>
+</tr>
+<tr>
+<td valign="middle" width="128"><a href="certificates/openlearn/introduction-ai-statement.pdf"><img src="certificates/openlearn/introduction-ai-statement.png" width="112" height="158" alt="An introduction to artificial intelligence, Openlearn certificate (PDF)"></a></td>
+<td valign="middle"><b><a href="certificates/openlearn/introduction-ai-statement.pdf">An introduction to artificial intelligence</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 </table>
 
