@@ -8,12 +8,12 @@
 # Brandi Schoemaker — Certifications
 
 <p align="center">
-  <img alt="32 credentials" src="https://img.shields.io/badge/credentials-32-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="4 issuers" src="https://img.shields.io/badge/issuers-4-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="36 credentials" src="https://img.shields.io/badge/credentials-36-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="5 issuers" src="https://img.shields.io/badge/issuers-5-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest credential Nov 2026" src="https://img.shields.io/badge/latest%20credential-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center"><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
+<p align="center"><a href="#langchain-academy">LangChain&nbsp;Academy</a>&nbsp;(15) · <a href="#neo4j-graphacademy">Neo4j&nbsp;GraphAcademy</a>&nbsp;(14) · <a href="#datadog-learning-center">Datadog&nbsp;Learning&nbsp;Center</a>&nbsp;(4) · <a href="#anthropic-academy">Anthropic&nbsp;Academy</a>&nbsp;(2) · <a href="#redis-university">Redis&nbsp;University</a>&nbsp;(1)</p>
 
 ## LangChain Academy
 
@@ -150,6 +150,33 @@
 <tr>
 <td valign="middle" width="176"><a href="https://graphacademy.neo4j.com/c/886b2eec-9e5d-4d47-a91a-d4fd6df16d17/"><img src="badges/neo4j/workshop-zero.png" width="128" height="80" alt="Zero to Production Hands-On Workshop, Neo4j GraphAcademy badge"></a></td>
 <td valign="middle"><b><a href="https://graphacademy.neo4j.com/c/886b2eec-9e5d-4d47-a91a-d4fd6df16d17/">Zero to Production Hands-On Workshop</a></b><br>Issued&nbsp;28&nbsp;Nov&nbsp;2026</td>
+</tr>
+</table>
+
+## Datadog Learning Center
+
+<sub>4 credentials · <a href="https://learn.datadoghq.com">learn.datadoghq.com</a></sub>
+
+<table width="100%">
+<tr>
+<th align="left" width="176">Badge</th>
+<th align="left" width="240">Credential</th>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://learn.datadoghq.com/certificates/xn49cru3qb"><img src="badges/datadog/introduction-to-observability.png" width="113" height="80" alt="Introduction to Observability, Datadog Learning Center badge"></a></td>
+<td valign="middle"><b><a href="https://learn.datadoghq.com/certificates/xn49cru3qb">Introduction to Observability</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://learn.datadoghq.com/certificates/fqhkhb6pti"><img src="badges/datadog/the-learning-environment.png" width="61" height="80" alt="The Learning Environment, Datadog Learning Center badge"></a></td>
+<td valign="middle"><b><a href="https://learn.datadoghq.com/certificates/fqhkhb6pti">The Learning Environment</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://learn.datadoghq.com/certificates/srz9tncvqk"><img src="badges/datadog/understanding-opentelemetry.png" width="113" height="80" alt="Understanding OpenTelemetry, Datadog Learning Center badge"></a></td>
+<td valign="middle"><b><a href="https://learn.datadoghq.com/certificates/srz9tncvqk">Understanding OpenTelemetry</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
+</tr>
+<tr>
+<td valign="middle" width="176"><a href="https://learn.datadoghq.com/certificates/uniopscjtn"><img src="badges/datadog/understanding-slos.png" width="113" height="80" alt="Understanding Service Level Objectives (SLOs), Datadog Learning Center badge"></a></td>
+<td valign="middle"><b><a href="https://learn.datadoghq.com/certificates/uniopscjtn">Understanding Service Level Objectives (SLOs)</a></b><br>Issued&nbsp;29&nbsp;Nov&nbsp;2026</td>
 </tr>
 </table>
 

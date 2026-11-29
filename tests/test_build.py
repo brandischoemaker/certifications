@@ -179,6 +179,12 @@ class ImageSizingTests(unittest.TestCase):
         self.assertLessEqual(w, build.WIDE_MAX_WIDTH)
         self.assertEqual(build.badge_dims((5000, 1000)), (build.WIDE_MAX_WIDTH, 32))
 
+    def test_portrait_keeps_aspect_ratio(self):
+        w, h = build.badge_dims((1218, 1588))
+        self.assertEqual(h, build.WIDE_HEIGHT)
+        self.assertEqual(w, 61)
+        self.assertEqual(build.badge_dims((4, 5)), (build.BADGE_WIDTH, build.BADGE_WIDTH))
+
     def test_readme_sizes_wide_vs_square_and_nav_stays_together(self):
         root = self.tmp / "root"
         (root / "acme").mkdir(parents=True)

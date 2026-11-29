@@ -53,6 +53,7 @@ ISSUERS = {
     "cisco": ("Cisco Networking Academy", "https://www.netacad.com"),
     "qdrant": ("Qdrant", "https://qdrant.tech/course"),
     "redis": ("Redis University", "https://university.redis.io"),
+    "datadog": ("Datadog Learning Center", "https://learn.datadoghq.com"),
     "fortinet": ("Fortinet Training Institute", "https://training.fortinet.com"),
     "greatlearning": ("Great Learning Academy", "https://www.mygreatlearning.com/academy"),
 }
@@ -212,10 +213,14 @@ def image_size(path):
 
 def badge_dims(size):
     """Display (width, height) for an image of the given pixel size.
-    Square-ish or unknown -> BADGE_WIDTH square; wide -> fixed height."""
-    if not size or size[0] / size[1] <= WIDE_RATIO:
+    Square-ish or unknown -> BADGE_WIDTH square; wide or tall -> fixed height."""
+    if not size:
         return BADGE_WIDTH, BADGE_WIDTH
     ratio = size[0] / size[1]
+    if ratio < 1 / WIDE_RATIO:  # portrait: keep the aspect, cap the height
+        return round(WIDE_HEIGHT * ratio), WIDE_HEIGHT
+    if ratio <= WIDE_RATIO:
+        return BADGE_WIDTH, BADGE_WIDTH
     w = min(WIDE_MAX_WIDTH, round(WIDE_HEIGHT * ratio))
     return w, round(w / ratio)
 
